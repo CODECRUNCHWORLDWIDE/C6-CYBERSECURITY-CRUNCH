@@ -2,341 +2,677 @@
   "repo": "C6-CYBERSECURITY-CRUNCH",
   "updated": "2026-06-11T14:23:04-05:00",
   "files": [
-    {"path": "._README.md", "title": ". README"},
-    {"path": "._SYLLABUS.md", "title": ". SYLLABUS"},
-    {"path": "C6-SPRING2025/._C6-README-SPRING2025.md", "title": ". C6 README SPRING2025"},
-    {"path": "C6-SPRING2025/C6-README-SPRING2025.md", "title": "Course Content - Spring 2025"},
-    {"path": "C6-SPRING2025/C6-RESOURCES/Cryptography-Demo/._Commands.md", "title": ". Commands"},
-    {"path": "C6-SPRING2025/C6-RESOURCES/Cryptography-Demo/Commands.md", "title": "Cybersecurity Hashing & Encryption Demos"},
-    {"path": "C6-SPRING2025/C6-RESOURCES/Linux-Fundamentals-Activity/._Week2Activity.md", "title": ". Week2Activity"},
-    {"path": "C6-SPRING2025/C6-RESOURCES/Linux-Fundamentals-Activity/Week2Activity.md", "title": "How to Use VS Code with the Replit File"},
-    {"path": "README.md", "title": "C6 · Cybersecurity Crunch"},
-    {"path": "SYLLABUS.md", "title": "C6 · Cybersecurity Crunch — Full Syllabus"},
-    {"path": "branding/._BRAND.md", "title": ". BRAND"},
-    {"path": "branding/BRAND.md", "title": "C6 · Cybersecurity Crunch — Brand Guide"},
-    {"path": "curriculum/week-01-security-mindset-and-linux-security/._README.md", "title": ". README"},
-    {"path": "curriculum/week-01-security-mindset-and-linux-security/._homework.md", "title": ". homework"},
-    {"path": "curriculum/week-01-security-mindset-and-linux-security/._quiz.md", "title": ". quiz"},
-    {"path": "curriculum/week-01-security-mindset-and-linux-security/._resources.md", "title": ". resources"},
-    {"path": "curriculum/week-01-security-mindset-and-linux-security/README.md", "title": "Week 1 — The Security Mindset and the Linux Security Model"},
-    {"path": "curriculum/week-01-security-mindset-and-linux-security/challenges/._README.md", "title": ". README"},
-    {"path": "curriculum/week-01-security-mindset-and-linux-security/challenges/._challenge-01-overthewire-bandit.md", "title": ". challenge 01 overthewire bandit"},
-    {"path": "curriculum/week-01-security-mindset-and-linux-security/challenges/README.md", "title": "Week 1 — Challenges"},
-    {"path": "curriculum/week-01-security-mindset-and-linux-security/challenges/challenge-01-overthewire-bandit.md", "title": "Challenge 1 — OverTheWire Bandit, levels 0-5"},
-    {"path": "curriculum/week-01-security-mindset-and-linux-security/exercises/._README.md", "title": ". README"},
-    {"path": "curriculum/week-01-security-mindset-and-linux-security/exercises/._exercise-01-threat-model-your-laptop.md", "title": ". exercise 01 threat model your laptop"},
-    {"path": "curriculum/week-01-security-mindset-and-linux-security/exercises/._exercise-02-permissions-and-setuid.md", "title": ". exercise 02 permissions and setuid"},
-    {"path": "curriculum/week-01-security-mindset-and-linux-security/exercises/._exercise-03-read-the-auth-log.md", "title": ". exercise 03 read the auth log"},
-    {"path": "curriculum/week-01-security-mindset-and-linux-security/exercises/README.md", "title": "Week 1 — Exercises"},
-    {"path": "curriculum/week-01-security-mindset-and-linux-security/exercises/exercise-01-threat-model-your-laptop.md", "title": "Exercise 1 — Threat-model your laptop"},
-    {"path": "curriculum/week-01-security-mindset-and-linux-security/exercises/exercise-02-permissions-and-setuid.md", "title": "Exercise 2 — Permissions and `setuid`"},
-    {"path": "curriculum/week-01-security-mindset-and-linux-security/exercises/exercise-03-read-the-auth-log.md", "title": "Exercise 3 — Read the auth log"},
-    {"path": "curriculum/week-01-security-mindset-and-linux-security/homework.md", "title": "Week 1 Homework"},
-    {"path": "curriculum/week-01-security-mindset-and-linux-security/lecture-notes/._01-the-security-mindset-and-the-cia-triad.md", "title": ". 01 the security mindset and the cia triad"},
-    {"path": "curriculum/week-01-security-mindset-and-linux-security/lecture-notes/._02-the-linux-security-model.md", "title": ". 02 the linux security model"},
-    {"path": "curriculum/week-01-security-mindset-and-linux-security/lecture-notes/01-the-security-mindset-and-the-cia-triad.md", "title": "Lecture 1 — The Security Mindset and the CIA Triad"},
-    {"path": "curriculum/week-01-security-mindset-and-linux-security/lecture-notes/02-the-linux-security-model.md", "title": "Lecture 2 — The Linux Security Model"},
-    {"path": "curriculum/week-01-security-mindset-and-linux-security/mini-project/._README.md", "title": ". README"},
-    {"path": "curriculum/week-01-security-mindset-and-linux-security/mini-project/README.md", "title": "Mini-Project — A Threat Model of a System You Actually Use"},
-    {"path": "curriculum/week-01-security-mindset-and-linux-security/quiz.md", "title": "Week 1 — Quiz"},
-    {"path": "curriculum/week-01-security-mindset-and-linux-security/resources.md", "title": "Week 1 — Resources"},
-    {"path": "curriculum/week-02-networking-for-security/._README.md", "title": ". README"},
-    {"path": "curriculum/week-02-networking-for-security/._homework.md", "title": ". homework"},
-    {"path": "curriculum/week-02-networking-for-security/._quiz.md", "title": ". quiz"},
-    {"path": "curriculum/week-02-networking-for-security/._resources.md", "title": ". resources"},
-    {"path": "curriculum/week-02-networking-for-security/README.md", "title": "Week 2 — Networking for Security"},
-    {"path": "curriculum/week-02-networking-for-security/challenges/._README.md", "title": ". README"},
-    {"path": "curriculum/week-02-networking-for-security/challenges/._challenge-01-decode-a-pcap.md", "title": ". challenge 01 decode a pcap"},
-    {"path": "curriculum/week-02-networking-for-security/challenges/README.md", "title": "Week 2 — Challenges"},
-    {"path": "curriculum/week-02-networking-for-security/challenges/challenge-01-decode-a-pcap.md", "title": "Challenge 1 — Decode a Public Sample PCAP"},
-    {"path": "curriculum/week-02-networking-for-security/exercises/._README.md", "title": ". README"},
-    {"path": "curriculum/week-02-networking-for-security/exercises/._exercise-01-capture-your-own-traffic.md", "title": ". exercise 01 capture your own traffic"},
-    {"path": "curriculum/week-02-networking-for-security/exercises/._exercise-02-tcpdump-puzzles.md", "title": ". exercise 02 tcpdump puzzles"},
-    {"path": "curriculum/week-02-networking-for-security/exercises/._exercise-03-nftables-rules.md", "title": ". exercise 03 nftables rules"},
-    {"path": "curriculum/week-02-networking-for-security/exercises/README.md", "title": "Week 2 — Exercises"},
-    {"path": "curriculum/week-02-networking-for-security/exercises/exercise-01-capture-your-own-traffic.md", "title": "Exercise 1 — Capture Your Own Traffic"},
-    {"path": "curriculum/week-02-networking-for-security/exercises/exercise-02-tcpdump-puzzles.md", "title": "Exercise 2 — `tcpdump` Puzzles"},
-    {"path": "curriculum/week-02-networking-for-security/exercises/exercise-03-nftables-rules.md", "title": "Exercise 3 — `nftables` Rules"},
-    {"path": "curriculum/week-02-networking-for-security/homework.md", "title": "Week 2 Homework"},
-    {"path": "curriculum/week-02-networking-for-security/lecture-notes/._01-tcp-ip-from-a-security-angle.md", "title": ". 01 tcp ip from a security angle"},
-    {"path": "curriculum/week-02-networking-for-security/lecture-notes/._02-reading-packets-with-tcpdump-and-wireshark.md", "title": ". 02 reading packets with tcpdump and wireshark"},
-    {"path": "curriculum/week-02-networking-for-security/lecture-notes/._03-firewalls-and-segmentation.md", "title": ". 03 firewalls and segmentation"},
-    {"path": "curriculum/week-02-networking-for-security/lecture-notes/01-tcp-ip-from-a-security-angle.md", "title": "Lecture 1 — TCP/IP from a Security Angle"},
-    {"path": "curriculum/week-02-networking-for-security/lecture-notes/02-reading-packets-with-tcpdump-and-wireshark.md", "title": "Lecture 2 — Reading Packets with `tcpdump` and Wireshark"},
-    {"path": "curriculum/week-02-networking-for-security/lecture-notes/03-firewalls-and-segmentation.md", "title": "Lecture 3 — Firewalls and Segmentation"},
-    {"path": "curriculum/week-02-networking-for-security/mini-project/._README.md", "title": ". README"},
-    {"path": "curriculum/week-02-networking-for-security/mini-project/README.md", "title": "Mini-Project — An Annotated PCAP of Your Own Home Network"},
-    {"path": "curriculum/week-02-networking-for-security/quiz.md", "title": "Week 2 — Quiz"},
-    {"path": "curriculum/week-02-networking-for-security/resources.md", "title": "Week 2 — Resources"},
-    {"path": "curriculum/week-03-threat-modeling-and-risk/._README.md", "title": ". README"},
-    {"path": "curriculum/week-03-threat-modeling-and-risk/._homework.md", "title": ". homework"},
-    {"path": "curriculum/week-03-threat-modeling-and-risk/._quiz.md", "title": ". quiz"},
-    {"path": "curriculum/week-03-threat-modeling-and-risk/._resources.md", "title": ". resources"},
-    {"path": "curriculum/week-03-threat-modeling-and-risk/README.md", "title": "Week 3 — Threat Modeling and Risk"},
-    {"path": "curriculum/week-03-threat-modeling-and-risk/challenges/._README.md", "title": ". README"},
-    {"path": "curriculum/week-03-threat-modeling-and-risk/challenges/._challenge-01-threat-model-real-oss-project.md", "title": ". challenge 01 threat model real oss project"},
-    {"path": "curriculum/week-03-threat-modeling-and-risk/challenges/README.md", "title": "Week 3 — Challenges"},
-    {"path": "curriculum/week-03-threat-modeling-and-risk/challenges/challenge-01-threat-model-real-oss-project.md", "title": "Challenge 1 — Threat-model a Real Open-source Project"},
-    {"path": "curriculum/week-03-threat-modeling-and-risk/exercises/._README.md", "title": ". README"},
-    {"path": "curriculum/week-03-threat-modeling-and-risk/exercises/._exercise-01-stride-on-todo-app.md", "title": ". exercise 01 stride on todo app"},
-    {"path": "curriculum/week-03-threat-modeling-and-risk/exercises/._exercise-02-attack-tree-for-ssh.md", "title": ". exercise 02 attack tree for ssh"},
-    {"path": "curriculum/week-03-threat-modeling-and-risk/exercises/._exercise-03-risk-register.md", "title": ". exercise 03 risk register"},
-    {"path": "curriculum/week-03-threat-modeling-and-risk/exercises/README.md", "title": "Week 3 — Exercises"},
-    {"path": "curriculum/week-03-threat-modeling-and-risk/exercises/exercise-01-stride-on-todo-app.md", "title": "Exercise 1 — STRIDE on a Todo-list Web App"},
-    {"path": "curriculum/week-03-threat-modeling-and-risk/exercises/exercise-02-attack-tree-for-ssh.md", "title": "Exercise 2 — Attack Tree for \"Compromise an SSH-accessible Linux Server\""},
-    {"path": "curriculum/week-03-threat-modeling-and-risk/exercises/exercise-03-risk-register.md", "title": "Exercise 3 — Build a Risk Register"},
-    {"path": "curriculum/week-03-threat-modeling-and-risk/homework.md", "title": "Week 3 Homework"},
-    {"path": "curriculum/week-03-threat-modeling-and-risk/lecture-notes/._01-stride-and-attack-trees.md", "title": ". 01 stride and attack trees"},
-    {"path": "curriculum/week-03-threat-modeling-and-risk/lecture-notes/._02-asset-vs-attacker-driven-models.md", "title": ". 02 asset vs attacker driven models"},
-    {"path": "curriculum/week-03-threat-modeling-and-risk/lecture-notes/._03-risk-likelihood-times-impact-and-its-limits.md", "title": ". 03 risk likelihood times impact and its limits"},
-    {"path": "curriculum/week-03-threat-modeling-and-risk/lecture-notes/01-stride-and-attack-trees.md", "title": "Lecture 1 — STRIDE and Attack Trees"},
-    {"path": "curriculum/week-03-threat-modeling-and-risk/lecture-notes/02-asset-vs-attacker-driven-models.md", "title": "Lecture 2 — Asset-Driven vs. Attacker-Driven Models"},
-    {"path": "curriculum/week-03-threat-modeling-and-risk/lecture-notes/03-risk-likelihood-times-impact-and-its-limits.md", "title": "Lecture 3 — `Risk = Likelihood × Impact` and its Limits"},
-    {"path": "curriculum/week-03-threat-modeling-and-risk/mini-project/._README.md", "title": ". README"},
-    {"path": "curriculum/week-03-threat-modeling-and-risk/mini-project/README.md", "title": "Mini-Project — A Full Threat Model of a Real System You Use"},
-    {"path": "curriculum/week-03-threat-modeling-and-risk/quiz.md", "title": "Week 3 — Quiz"},
-    {"path": "curriculum/week-03-threat-modeling-and-risk/resources.md", "title": "Week 3 — Resources"},
-    {"path": "curriculum/week-04-owasp-top-10-python/._README.md", "title": ". README"},
-    {"path": "curriculum/week-04-owasp-top-10-python/._homework.md", "title": ". homework"},
-    {"path": "curriculum/week-04-owasp-top-10-python/._quiz.md", "title": ". quiz"},
-    {"path": "curriculum/week-04-owasp-top-10-python/._resources.md", "title": ". resources"},
-    {"path": "curriculum/week-04-owasp-top-10-python/README.md", "title": "Week 4 — OWASP Top 10 in Python"},
-    {"path": "curriculum/week-04-owasp-top-10-python/challenges/._README.md", "title": ". README"},
-    {"path": "curriculum/week-04-owasp-top-10-python/challenges/._challenge-01-audit-flask-app.md", "title": ". challenge 01 audit flask app"},
-    {"path": "curriculum/week-04-owasp-top-10-python/challenges/README.md", "title": "Week 4 — Challenges"},
-    {"path": "curriculum/week-04-owasp-top-10-python/challenges/challenge-01-audit-flask-app.md", "title": "Challenge 1 — Audit a Flask App for the OWASP Top 10"},
-    {"path": "curriculum/week-04-owasp-top-10-python/exercises/._README.md", "title": ". README"},
-    {"path": "curriculum/week-04-owasp-top-10-python/exercises/._exercise-01-injection-and-access-control.md", "title": ". exercise 01 injection and access control"},
-    {"path": "curriculum/week-04-owasp-top-10-python/exercises/._exercise-02-crypto-and-auth.md", "title": ". exercise 02 crypto and auth"},
-    {"path": "curriculum/week-04-owasp-top-10-python/exercises/._exercise-03-ssrf-and-deserialisation.md", "title": ". exercise 03 ssrf and deserialisation"},
-    {"path": "curriculum/week-04-owasp-top-10-python/exercises/README.md", "title": "Week 4 — Exercises"},
-    {"path": "curriculum/week-04-owasp-top-10-python/exercises/exercise-01-injection-and-access-control.md", "title": "Exercise 1 — Injection and Broken Access Control"},
-    {"path": "curriculum/week-04-owasp-top-10-python/exercises/exercise-02-crypto-and-auth.md", "title": "Exercise 2 — Cryptographic Failures and Authentication Failures"},
-    {"path": "curriculum/week-04-owasp-top-10-python/exercises/exercise-03-ssrf-and-deserialisation.md", "title": "Exercise 3 — SSRF and Deserialisation"},
-    {"path": "curriculum/week-04-owasp-top-10-python/homework.md", "title": "Week 4 Homework"},
-    {"path": "curriculum/week-04-owasp-top-10-python/lecture-notes/._01-injection-broken-access-broken-auth.md", "title": ". 01 injection broken access broken auth"},
-    {"path": "curriculum/week-04-owasp-top-10-python/lecture-notes/._02-crypto-failures-and-misconfig.md", "title": ". 02 crypto failures and misconfig"},
-    {"path": "curriculum/week-04-owasp-top-10-python/lecture-notes/._03-the-rest-vulnerable-components-logging-ssrf.md", "title": ". 03 the rest vulnerable components logging ssrf"},
-    {"path": "curriculum/week-04-owasp-top-10-python/lecture-notes/01-injection-broken-access-broken-auth.md", "title": "Lecture 1 — Injection, Broken Access Control, and Authentication Failures"},
-    {"path": "curriculum/week-04-owasp-top-10-python/lecture-notes/02-crypto-failures-and-misconfig.md", "title": "Lecture 2 — Cryptographic Failures, Misconfiguration, and Insecure Design"},
-    {"path": "curriculum/week-04-owasp-top-10-python/lecture-notes/03-the-rest-vulnerable-components-logging-ssrf.md", "title": "Lecture 3 — The Rest: Vulnerable Components, Logging, SSRF, Integrity"},
-    {"path": "curriculum/week-04-owasp-top-10-python/mini-project/._README.md", "title": ". README"},
-    {"path": "curriculum/week-04-owasp-top-10-python/mini-project/README.md", "title": "Mini-Project — Patch the OWASP Top 10 in a Deliberately Vulnerable Python App"},
-    {"path": "curriculum/week-04-owasp-top-10-python/quiz.md", "title": "Week 4 — Quiz"},
-    {"path": "curriculum/week-04-owasp-top-10-python/resources.md", "title": "Week 4 — Resources"},
-    {"path": "curriculum/week-05-secure-coding-python/._README.md", "title": ". README"},
-    {"path": "curriculum/week-05-secure-coding-python/._homework.md", "title": ". homework"},
-    {"path": "curriculum/week-05-secure-coding-python/._quiz.md", "title": ". quiz"},
-    {"path": "curriculum/week-05-secure-coding-python/._resources.md", "title": ". resources"},
-    {"path": "curriculum/week-05-secure-coding-python/README.md", "title": "Week 5 — Secure Coding in Python"},
-    {"path": "curriculum/week-05-secure-coding-python/challenges/._README.md", "title": ". README"},
-    {"path": "curriculum/week-05-secure-coding-python/challenges/._challenge-01-audit-your-c1-mini-project.md", "title": ". challenge 01 audit your c1 mini project"},
-    {"path": "curriculum/week-05-secure-coding-python/challenges/README.md", "title": "Week 5 — Challenges"},
-    {"path": "curriculum/week-05-secure-coding-python/challenges/challenge-01-audit-your-c1-mini-project.md", "title": "Challenge 1 — Audit Your Own C1 Mini-Project"},
-    {"path": "curriculum/week-05-secure-coding-python/exercises/._README.md", "title": ". README"},
-    {"path": "curriculum/week-05-secure-coding-python/exercises/._exercise-01-pickle-rce.md", "title": ". exercise 01 pickle rce"},
-    {"path": "curriculum/week-05-secure-coding-python/exercises/._exercise-02-redos-attack.md", "title": ". exercise 02 redos attack"},
-    {"path": "curriculum/week-05-secure-coding-python/exercises/._exercise-03-run-bandit-semgrep.md", "title": ". exercise 03 run bandit semgrep"},
-    {"path": "curriculum/week-05-secure-coding-python/exercises/README.md", "title": "Week 5 — Exercises"},
-    {"path": "curriculum/week-05-secure-coding-python/exercises/exercise-01-pickle-rce.md", "title": "Exercise 1 — Pickle RCE: Build It, Break It, Patch It"},
-    {"path": "curriculum/week-05-secure-coding-python/exercises/exercise-02-redos-attack.md", "title": "Exercise 2 — ReDoS: Catastrophic Backtracking and Three Fixes"},
-    {"path": "curriculum/week-05-secure-coding-python/exercises/exercise-03-run-bandit-semgrep.md", "title": "Exercise 3 — First-Run bandit, semgrep, pip-audit"},
-    {"path": "curriculum/week-05-secure-coding-python/homework.md", "title": "Week 5 Homework"},
-    {"path": "curriculum/week-05-secure-coding-python/lecture-notes/._01-the-deserialization-trap-pickle-yaml.md", "title": ". 01 the deserialization trap pickle yaml"},
-    {"path": "curriculum/week-05-secure-coding-python/lecture-notes/._02-ssrf-redos-and-the-stdlib-footguns.md", "title": ". 02 ssrf redos and the stdlib footguns"},
-    {"path": "curriculum/week-05-secure-coding-python/lecture-notes/._03-bandit-semgrep-pip-audit-in-CI.md", "title": ". 03 bandit semgrep pip audit in CI"},
-    {"path": "curriculum/week-05-secure-coding-python/lecture-notes/01-the-deserialization-trap-pickle-yaml.md", "title": "Lecture 1 — The Deserialization Trap: pickle, yaml, and Friends"},
-    {"path": "curriculum/week-05-secure-coding-python/lecture-notes/02-ssrf-redos-and-the-stdlib-footguns.md", "title": "Lecture 2 — SSRF, ReDoS, and the Stdlib Footguns"},
-    {"path": "curriculum/week-05-secure-coding-python/lecture-notes/03-bandit-semgrep-pip-audit-in-CI.md", "title": "Lecture 3 — bandit, semgrep, pip-audit in CI"},
-    {"path": "curriculum/week-05-secure-coding-python/mini-project/._README.md", "title": ". README"},
-    {"path": "curriculum/week-05-secure-coding-python/mini-project/README.md", "title": "Mini-Project — Audit a Real Python Codebase with bandit + semgrep + pip-audit"},
-    {"path": "curriculum/week-05-secure-coding-python/quiz.md", "title": "Week 5 — Quiz"},
-    {"path": "curriculum/week-05-secure-coding-python/resources.md", "title": "Week 5 — Resources"},
-    {"path": "curriculum/week-06-code-review-for-security/._README.md", "title": ". README"},
-    {"path": "curriculum/week-06-code-review-for-security/._homework.md", "title": ". homework"},
-    {"path": "curriculum/week-06-code-review-for-security/._quiz.md", "title": ". quiz"},
-    {"path": "curriculum/week-06-code-review-for-security/._resources.md", "title": ". resources"},
-    {"path": "curriculum/week-06-code-review-for-security/README.md", "title": "Week 6 — Code Review for Security"},
-    {"path": "curriculum/week-06-code-review-for-security/challenges/._README.md", "title": ". README"},
-    {"path": "curriculum/week-06-code-review-for-security/challenges/._challenge-01-audit-an-OSS-PR.md", "title": ". challenge 01 audit an OSS PR"},
-    {"path": "curriculum/week-06-code-review-for-security/challenges/README.md", "title": "Week 6 — Challenges"},
-    {"path": "curriculum/week-06-code-review-for-security/challenges/challenge-01-audit-an-OSS-PR.md", "title": "Challenge 1 — Audit an OSS PR"},
-    {"path": "curriculum/week-06-code-review-for-security/exercises/._README.md", "title": ". README"},
-    {"path": "curriculum/week-06-code-review-for-security/exercises/._exercise-01-review-a-real-pr.md", "title": ". exercise 01 review a real pr"},
-    {"path": "curriculum/week-06-code-review-for-security/exercises/._exercise-02-spot-the-pattern.md", "title": ". exercise 02 spot the pattern"},
-    {"path": "curriculum/week-06-code-review-for-security/exercises/._exercise-03-checklist-vs-model.md", "title": ". exercise 03 checklist vs model"},
-    {"path": "curriculum/week-06-code-review-for-security/exercises/README.md", "title": "Week 6 — Exercises"},
-    {"path": "curriculum/week-06-code-review-for-security/exercises/exercise-01-review-a-real-pr.md", "title": "Exercise 1 — Review a Real Public PR"},
-    {"path": "curriculum/week-06-code-review-for-security/exercises/exercise-02-spot-the-pattern.md", "title": "Exercise 2 — Spot the Pattern"},
-    {"path": "curriculum/week-06-code-review-for-security/exercises/exercise-03-checklist-vs-model.md", "title": "Exercise 3 — Checklist vs. Model"},
-    {"path": "curriculum/week-06-code-review-for-security/homework.md", "title": "Week 6 Homework"},
-    {"path": "curriculum/week-06-code-review-for-security/lecture-notes/._01-reviewing-prs-with-a-security-lens.md", "title": ". 01 reviewing prs with a security lens"},
-    {"path": "curriculum/week-06-code-review-for-security/lecture-notes/._02-pattern-matching-for-vulnerability-classes.md", "title": ". 02 pattern matching for vulnerability classes"},
-    {"path": "curriculum/week-06-code-review-for-security/lecture-notes/._03-model-based-vs-checklist-based-review.md", "title": ". 03 model based vs checklist based review"},
-    {"path": "curriculum/week-06-code-review-for-security/lecture-notes/01-reviewing-prs-with-a-security-lens.md", "title": "Lecture 1 — Reviewing PRs with a Security Lens"},
-    {"path": "curriculum/week-06-code-review-for-security/lecture-notes/02-pattern-matching-for-vulnerability-classes.md", "title": "Lecture 2 — Pattern Matching for Vulnerability Classes"},
-    {"path": "curriculum/week-06-code-review-for-security/lecture-notes/03-model-based-vs-checklist-based-review.md", "title": "Lecture 3 — Model-Based vs. Checklist-Based Review"},
-    {"path": "curriculum/week-06-code-review-for-security/mini-project/._README.md", "title": ". README"},
-    {"path": "curriculum/week-06-code-review-for-security/mini-project/README.md", "title": "Mini-Project — Full Security Code Review on a Real OSS PR"},
-    {"path": "curriculum/week-06-code-review-for-security/quiz.md", "title": "Week 6 — Quiz"},
-    {"path": "curriculum/week-06-code-review-for-security/resources.md", "title": "Week 6 — Resources"},
-    {"path": "curriculum/week-07-authorized-recon-and-scanning/._README.md", "title": ". README"},
-    {"path": "curriculum/week-07-authorized-recon-and-scanning/._homework.md", "title": ". homework"},
-    {"path": "curriculum/week-07-authorized-recon-and-scanning/._quiz.md", "title": ". quiz"},
-    {"path": "curriculum/week-07-authorized-recon-and-scanning/._resources.md", "title": ". resources"},
-    {"path": "curriculum/week-07-authorized-recon-and-scanning/README.md", "title": "Week 7 — Authorized Recon and Scanning"},
-    {"path": "curriculum/week-07-authorized-recon-and-scanning/challenges/._challenge-01-write-a-recon-runbook.md", "title": ". challenge 01 write a recon runbook"},
-    {"path": "curriculum/week-07-authorized-recon-and-scanning/challenges/challenge-01-write-a-recon-runbook.md", "title": "Challenge 1 — Write a Recon Runbook"},
-    {"path": "curriculum/week-07-authorized-recon-and-scanning/exercises/._SOLUTIONS.md", "title": ". SOLUTIONS"},
-    {"path": "curriculum/week-07-authorized-recon-and-scanning/exercises/._exercise-01-scan-your-own-host.md", "title": ". exercise 01 scan your own host"},
-    {"path": "curriculum/week-07-authorized-recon-and-scanning/exercises/._exercise-02-nse-scripts-on-vulnerable-vm.md", "title": ". exercise 02 nse scripts on vulnerable vm"},
-    {"path": "curriculum/week-07-authorized-recon-and-scanning/exercises/SOLUTIONS.md", "title": "Week 7 — Exercise Solutions"},
-    {"path": "curriculum/week-07-authorized-recon-and-scanning/exercises/exercise-01-scan-your-own-host.md", "title": "Exercise 1 — Scan Your Own Host"},
-    {"path": "curriculum/week-07-authorized-recon-and-scanning/exercises/exercise-02-nse-scripts-on-vulnerable-vm.md", "title": "Exercise 2 — NSE Scripts on a Vulnerable VM You Own"},
-    {"path": "curriculum/week-07-authorized-recon-and-scanning/homework.md", "title": "Week 7 Homework"},
-    {"path": "curriculum/week-07-authorized-recon-and-scanning/lecture-notes/._01-rules-of-engagement-and-scope.md", "title": ". 01 rules of engagement and scope"},
-    {"path": "curriculum/week-07-authorized-recon-and-scanning/lecture-notes/._02-host-discovery-and-port-scanning.md", "title": ". 02 host discovery and port scanning"},
-    {"path": "curriculum/week-07-authorized-recon-and-scanning/lecture-notes/._03-service-detection-and-fingerprinting.md", "title": ". 03 service detection and fingerprinting"},
-    {"path": "curriculum/week-07-authorized-recon-and-scanning/lecture-notes/01-rules-of-engagement-and-scope.md", "title": "Lecture 1 — Rules of Engagement and Scope"},
-    {"path": "curriculum/week-07-authorized-recon-and-scanning/lecture-notes/02-host-discovery-and-port-scanning.md", "title": "Lecture 2 — Host Discovery and Port Scanning"},
-    {"path": "curriculum/week-07-authorized-recon-and-scanning/lecture-notes/03-service-detection-and-fingerprinting.md", "title": "Lecture 3 — Service Detection, NSE, and OS Fingerprinting"},
-    {"path": "curriculum/week-07-authorized-recon-and-scanning/mini-project/._README.md", "title": ". README"},
-    {"path": "curriculum/week-07-authorized-recon-and-scanning/mini-project/README.md", "title": "Mini-Project — Full Authorised Recon Report on a Host You Own"},
-    {"path": "curriculum/week-07-authorized-recon-and-scanning/quiz.md", "title": "Week 7 — Quiz"},
-    {"path": "curriculum/week-07-authorized-recon-and-scanning/resources.md", "title": "Week 7 — Resources"},
-    {"path": "curriculum/week-08-web-application-security-hands-on/._README.md", "title": ". README"},
-    {"path": "curriculum/week-08-web-application-security-hands-on/._homework.md", "title": ". homework"},
-    {"path": "curriculum/week-08-web-application-security-hands-on/._quiz.md", "title": ". quiz"},
-    {"path": "curriculum/week-08-web-application-security-hands-on/._resources.md", "title": ". resources"},
-    {"path": "curriculum/week-08-web-application-security-hands-on/README.md", "title": "Week 8 — Web Application Security, Hands-On"},
-    {"path": "curriculum/week-08-web-application-security-hands-on/challenges/._challenge-01-csp-design.md", "title": ". challenge 01 csp design"},
-    {"path": "curriculum/week-08-web-application-security-hands-on/challenges/._challenge-02-zap-vs-burp-finding-comparison.md", "title": ". challenge 02 zap vs burp finding comparison"},
-    {"path": "curriculum/week-08-web-application-security-hands-on/challenges/challenge-01-csp-design.md", "title": "Challenge 1 — Design a Content Security Policy From Scratch"},
-    {"path": "curriculum/week-08-web-application-security-hands-on/challenges/challenge-02-zap-vs-burp-finding-comparison.md", "title": "Challenge 2 — ZAP vs Burp Community: A Comparative Finding Report"},
-    {"path": "curriculum/week-08-web-application-security-hands-on/exercises/._SOLUTIONS.md", "title": ". SOLUTIONS"},
-    {"path": "curriculum/week-08-web-application-security-hands-on/exercises/._exercise-01-stand-up-the-lab.md", "title": ". exercise 01 stand up the lab"},
-    {"path": "curriculum/week-08-web-application-security-hands-on/exercises/._exercise-02-exploit-the-top10-classes.md", "title": ". exercise 02 exploit the top10 classes"},
-    {"path": "curriculum/week-08-web-application-security-hands-on/exercises/SOLUTIONS.md", "title": "Exercises — Solutions"},
-    {"path": "curriculum/week-08-web-application-security-hands-on/exercises/exercise-01-stand-up-the-lab.md", "title": "Exercise 1 — Stand Up the Lab and Configure the Proxy"},
-    {"path": "curriculum/week-08-web-application-security-hands-on/exercises/exercise-02-exploit-the-top10-classes.md", "title": "Exercise 2 — Exploit Each Top-10 Class Against vuln_lab"},
-    {"path": "curriculum/week-08-web-application-security-hands-on/homework.md", "title": "Week 8 Homework"},
-    {"path": "curriculum/week-08-web-application-security-hands-on/lecture-notes/._01-intercepting-proxy-and-the-lab.md", "title": ". 01 intercepting proxy and the lab"},
-    {"path": "curriculum/week-08-web-application-security-hands-on/lecture-notes/._02-exploit-walkthrough.md", "title": ". 02 exploit walkthrough"},
-    {"path": "curriculum/week-08-web-application-security-hands-on/lecture-notes/._03-defence-csp-patches-and-regression.md", "title": ". 03 defence csp patches and regression"},
-    {"path": "curriculum/week-08-web-application-security-hands-on/lecture-notes/01-intercepting-proxy-and-the-lab.md", "title": "Lecture 1 — The Intercepting Proxy and the Lab"},
-    {"path": "curriculum/week-08-web-application-security-hands-on/lecture-notes/02-exploit-walkthrough.md", "title": "Lecture 2 — Exploit Walkthrough"},
-    {"path": "curriculum/week-08-web-application-security-hands-on/lecture-notes/03-defence-csp-patches-and-regression.md", "title": "Lecture 3 — Defence, CSP, Patches, and Regression"},
-    {"path": "curriculum/week-08-web-application-security-hands-on/mini-project/._README.md", "title": ". README"},
-    {"path": "curriculum/week-08-web-application-security-hands-on/mini-project/README.md", "title": "Mini-Project — Build, Exploit, and Ship the Patched vuln_lab"},
-    {"path": "curriculum/week-08-web-application-security-hands-on/mini-project/starter/._README.md", "title": ". README"},
-    {"path": "curriculum/week-08-web-application-security-hands-on/mini-project/starter/README.md", "title": "vuln_lab - starter"},
-    {"path": "curriculum/week-08-web-application-security-hands-on/quiz.md", "title": "Week 8 — Quiz"},
-    {"path": "curriculum/week-08-web-application-security-hands-on/resources.md", "title": "Week 8 — Resources"},
-    {"path": "curriculum/week-09-incident-response-and-log-forensics/._README.md", "title": ". README"},
-    {"path": "curriculum/week-09-incident-response-and-log-forensics/._homework.md", "title": ". homework"},
-    {"path": "curriculum/week-09-incident-response-and-log-forensics/._quiz.md", "title": ". quiz"},
-    {"path": "curriculum/week-09-incident-response-and-log-forensics/._resources.md", "title": ". resources"},
-    {"path": "curriculum/week-09-incident-response-and-log-forensics/README.md", "title": "Week 9 — Incident Response and Log Forensics"},
-    {"path": "curriculum/week-09-incident-response-and-log-forensics/challenges/._challenge-01-attck-mapping.md", "title": ". challenge 01 attck mapping"},
-    {"path": "curriculum/week-09-incident-response-and-log-forensics/challenges/._challenge-02-acquisition-runbook.md", "title": ". challenge 02 acquisition runbook"},
-    {"path": "curriculum/week-09-incident-response-and-log-forensics/challenges/challenge-01-attck-mapping.md", "title": "Challenge 1 — MITRE ATT&CK Mapping from Evidence Pointers"},
-    {"path": "curriculum/week-09-incident-response-and-log-forensics/challenges/challenge-02-acquisition-runbook.md", "title": "Challenge 2 — Write a Memory-Acquisition Runbook for Your Own Laptop"},
-    {"path": "curriculum/week-09-incident-response-and-log-forensics/exercises/._SOLUTIONS.md", "title": ". SOLUTIONS"},
-    {"path": "curriculum/week-09-incident-response-and-log-forensics/exercises/._exercise-01-first-30-minutes.md", "title": ". exercise 01 first 30 minutes"},
-    {"path": "curriculum/week-09-incident-response-and-log-forensics/exercises/SOLUTIONS.md", "title": "Week 9 — Exercise Solutions"},
-    {"path": "curriculum/week-09-incident-response-and-log-forensics/exercises/exercise-01-first-30-minutes.md", "title": "Exercise 1 — Walk the First-Thirty-Minutes Checklist"},
-    {"path": "curriculum/week-09-incident-response-and-log-forensics/homework.md", "title": "Week 9 — Homework"},
-    {"path": "curriculum/week-09-incident-response-and-log-forensics/lecture-notes/._01-ir-lifecycle-and-first-30-minutes.md", "title": ". 01 ir lifecycle and first 30 minutes"},
-    {"path": "curriculum/week-09-incident-response-and-log-forensics/lecture-notes/._02-linux-log-forensics.md", "title": ". 02 linux log forensics"},
-    {"path": "curriculum/week-09-incident-response-and-log-forensics/lecture-notes/._03-memory-acquisition-and-chain-of-custody.md", "title": ". 03 memory acquisition and chain of custody"},
-    {"path": "curriculum/week-09-incident-response-and-log-forensics/lecture-notes/01-ir-lifecycle-and-first-30-minutes.md", "title": "Lecture 1 — The Incident Response Lifecycle and the First Thirty Minutes"},
-    {"path": "curriculum/week-09-incident-response-and-log-forensics/lecture-notes/02-linux-log-forensics.md", "title": "Lecture 2 — Linux Log Forensics"},
-    {"path": "curriculum/week-09-incident-response-and-log-forensics/lecture-notes/03-memory-acquisition-and-chain-of-custody.md", "title": "Lecture 3 — Memory Acquisition, Chain of Custody, and the Post-Incident Report"},
-    {"path": "curriculum/week-09-incident-response-and-log-forensics/mini-project/._README.md", "title": ". README"},
-    {"path": "curriculum/week-09-incident-response-and-log-forensics/mini-project/README.md", "title": "Mini-Project — IR Drill on the Simulated Compromise of `web-prod-02`"},
-    {"path": "curriculum/week-09-incident-response-and-log-forensics/mini-project/starter/._README.md", "title": ". README"},
-    {"path": "curriculum/week-09-incident-response-and-log-forensics/mini-project/starter/._attck-map-template.md", "title": ". attck map template"},
-    {"path": "curriculum/week-09-incident-response-and-log-forensics/mini-project/starter/._custody-log-template.md", "title": ". custody log template"},
-    {"path": "curriculum/week-09-incident-response-and-log-forensics/mini-project/starter/._post-incident-template.md", "title": ". post incident template"},
-    {"path": "curriculum/week-09-incident-response-and-log-forensics/mini-project/starter/README.md", "title": "Starter — IR primary handoff brief"},
-    {"path": "curriculum/week-09-incident-response-and-log-forensics/mini-project/starter/attck-map-template.md", "title": "MITRE ATT&CK Mapping Template — IR-2026-014"},
-    {"path": "curriculum/week-09-incident-response-and-log-forensics/mini-project/starter/custody-log-template.md", "title": "Chain-of-custody log — IR-2026-014"},
-    {"path": "curriculum/week-09-incident-response-and-log-forensics/mini-project/starter/post-incident-template.md", "title": "Post-Incident Write-Up Template — IR-2026-014 — Suspected Compromise of web-prod-02"},
-    {"path": "curriculum/week-09-incident-response-and-log-forensics/quiz.md", "title": "Week 9 — Quiz"},
-    {"path": "curriculum/week-09-incident-response-and-log-forensics/resources.md", "title": "Week 9 — Resources"},
-    {"path": "curriculum/week-10-network-defense-firewalls-ids-vpn/._README.md", "title": ". README"},
-    {"path": "curriculum/week-10-network-defense-firewalls-ids-vpn/._homework.md", "title": ". homework"},
-    {"path": "curriculum/week-10-network-defense-firewalls-ids-vpn/._quiz.md", "title": ". quiz"},
-    {"path": "curriculum/week-10-network-defense-firewalls-ids-vpn/._resources.md", "title": ". resources"},
-    {"path": "curriculum/week-10-network-defense-firewalls-ids-vpn/README.md", "title": "Week 10 — Network Defence: Firewalls, IDS, and VPN"},
-    {"path": "curriculum/week-10-network-defense-firewalls-ids-vpn/challenges/._challenge-01-egress-breakout.md", "title": ". challenge 01 egress breakout"},
-    {"path": "curriculum/week-10-network-defense-firewalls-ids-vpn/challenges/._challenge-02-segmentation-blueprint.md", "title": ". challenge 02 segmentation blueprint"},
-    {"path": "curriculum/week-10-network-defense-firewalls-ids-vpn/challenges/challenge-01-egress-breakout.md", "title": "Challenge 1 — Egress Breakout"},
-    {"path": "curriculum/week-10-network-defense-firewalls-ids-vpn/challenges/challenge-02-segmentation-blueprint.md", "title": "Challenge 2 — Segmentation Blueprint for a Small Office"},
-    {"path": "curriculum/week-10-network-defense-firewalls-ids-vpn/exercises/._SOLUTIONS.md", "title": ". SOLUTIONS"},
-    {"path": "curriculum/week-10-network-defense-firewalls-ids-vpn/exercises/SOLUTIONS.md", "title": "Week 10 — Exercise Solutions"},
-    {"path": "curriculum/week-10-network-defense-firewalls-ids-vpn/homework.md", "title": "Week 10 — Homework"},
-    {"path": "curriculum/week-10-network-defense-firewalls-ids-vpn/lecture-notes/._01-stateful-firewalls-and-nftables.md", "title": ". 01 stateful firewalls and nftables"},
-    {"path": "curriculum/week-10-network-defense-firewalls-ids-vpn/lecture-notes/._02-suricata-ids-and-et-open.md", "title": ". 02 suricata ids and et open"},
-    {"path": "curriculum/week-10-network-defense-firewalls-ids-vpn/lecture-notes/._03-wireguard-and-network-segmentation.md", "title": ". 03 wireguard and network segmentation"},
-    {"path": "curriculum/week-10-network-defense-firewalls-ids-vpn/lecture-notes/01-stateful-firewalls-and-nftables.md", "title": "Lecture 1 — Stateful Firewalls and nftables"},
-    {"path": "curriculum/week-10-network-defense-firewalls-ids-vpn/lecture-notes/02-suricata-ids-and-et-open.md", "title": "Lecture 2 — Suricata IDS and the Emerging Threats Open Ruleset"},
-    {"path": "curriculum/week-10-network-defense-firewalls-ids-vpn/lecture-notes/03-wireguard-and-network-segmentation.md", "title": "Lecture 3 — WireGuard and Network Segmentation"},
-    {"path": "curriculum/week-10-network-defense-firewalls-ids-vpn/mini-project/._README.md", "title": ". README"},
-    {"path": "curriculum/week-10-network-defense-firewalls-ids-vpn/mini-project/README.md", "title": "Mini-Project — Home / Office Network Defence Plan"},
-    {"path": "curriculum/week-10-network-defense-firewalls-ids-vpn/mini-project/starter/._README.md", "title": ". README"},
-    {"path": "curriculum/week-10-network-defense-firewalls-ids-vpn/mini-project/starter/._allowed-flows-template.md", "title": ". allowed flows template"},
-    {"path": "curriculum/week-10-network-defense-firewalls-ids-vpn/mini-project/starter/._runbook-template.md", "title": ". runbook template"},
-    {"path": "curriculum/week-10-network-defense-firewalls-ids-vpn/mini-project/starter/._topology-template.md", "title": ". topology template"},
-    {"path": "curriculum/week-10-network-defense-firewalls-ids-vpn/mini-project/starter/README.md", "title": "Mini-Project Starter Files"},
-    {"path": "curriculum/week-10-network-defense-firewalls-ids-vpn/mini-project/starter/allowed-flows-template.md", "title": "Allowed-Flow Matrix — TEMPLATE"},
-    {"path": "curriculum/week-10-network-defense-firewalls-ids-vpn/mini-project/starter/runbook-template.md", "title": "Runbook — TEMPLATE"},
-    {"path": "curriculum/week-10-network-defense-firewalls-ids-vpn/mini-project/starter/topology-template.md", "title": "Topology and Addressing Plan — TEMPLATE"},
-    {"path": "curriculum/week-10-network-defense-firewalls-ids-vpn/quiz.md", "title": "Week 10 — Quiz"},
-    {"path": "curriculum/week-10-network-defense-firewalls-ids-vpn/resources.md", "title": "Week 10 — Resources"},
-    {"path": "curriculum/week-11-cloud-security-iam-and-misconfig/._README.md", "title": ". README"},
-    {"path": "curriculum/week-11-cloud-security-iam-and-misconfig/._homework.md", "title": ". homework"},
-    {"path": "curriculum/week-11-cloud-security-iam-and-misconfig/._quiz.md", "title": ". quiz"},
-    {"path": "curriculum/week-11-cloud-security-iam-and-misconfig/._resources.md", "title": ". resources"},
-    {"path": "curriculum/week-11-cloud-security-iam-and-misconfig/README.md", "title": "Week 11 — Cloud Security: IAM and Misconfiguration"},
-    {"path": "curriculum/week-11-cloud-security-iam-and-misconfig/challenges/._challenge-01-rotate-the-keys.md", "title": ". challenge 01 rotate the keys"},
-    {"path": "curriculum/week-11-cloud-security-iam-and-misconfig/challenges/._challenge-02-cross-account-role-trust.md", "title": ". challenge 02 cross account role trust"},
-    {"path": "curriculum/week-11-cloud-security-iam-and-misconfig/challenges/challenge-01-rotate-the-keys.md", "title": "Challenge 1 — Rotate the Keys"},
-    {"path": "curriculum/week-11-cloud-security-iam-and-misconfig/challenges/challenge-02-cross-account-role-trust.md", "title": "Challenge 2 — Cross-Account Role Trust"},
-    {"path": "curriculum/week-11-cloud-security-iam-and-misconfig/exercises/._SOLUTIONS.md", "title": ". SOLUTIONS"},
-    {"path": "curriculum/week-11-cloud-security-iam-and-misconfig/exercises/SOLUTIONS.md", "title": "Week 11 — Exercise Solutions"},
-    {"path": "curriculum/week-11-cloud-security-iam-and-misconfig/homework.md", "title": "Week 11 — Homework"},
-    {"path": "curriculum/week-11-cloud-security-iam-and-misconfig/lecture-notes/._01-iam-fundamentals-and-aws-policy-language.md", "title": ". 01 iam fundamentals and aws policy language"},
-    {"path": "curriculum/week-11-cloud-security-iam-and-misconfig/lecture-notes/._02-identity-resource-abac-and-scps.md", "title": ". 02 identity resource abac and scps"},
-    {"path": "curriculum/week-11-cloud-security-iam-and-misconfig/lecture-notes/._03-misconfig-scanning-prowler-checkov-scoutsuite.md", "title": ". 03 misconfig scanning prowler checkov scoutsuite"},
-    {"path": "curriculum/week-11-cloud-security-iam-and-misconfig/lecture-notes/01-iam-fundamentals-and-aws-policy-language.md", "title": "Lecture 1 — IAM Fundamentals and the AWS Policy Language"},
-    {"path": "curriculum/week-11-cloud-security-iam-and-misconfig/lecture-notes/02-identity-resource-abac-and-scps.md", "title": "Lecture 2 — Identity-, Resource-, Attribute-Based Policies and Service Control Policies"},
-    {"path": "curriculum/week-11-cloud-security-iam-and-misconfig/lecture-notes/03-misconfig-scanning-prowler-checkov-scoutsuite.md", "title": "Lecture 3 — Misconfiguration Scanning with Prowler, Checkov, and ScoutSuite"},
-    {"path": "curriculum/week-11-cloud-security-iam-and-misconfig/mini-project/._README.md", "title": ". README"},
-    {"path": "curriculum/week-11-cloud-security-iam-and-misconfig/mini-project/README.md", "title": "Week 11 — Mini-Project: Scan, Triage, Remediate"},
-    {"path": "curriculum/week-11-cloud-security-iam-and-misconfig/mini-project/starter/._README.md", "title": ". README"},
-    {"path": "curriculum/week-11-cloud-security-iam-and-misconfig/mini-project/starter/._design-doc-template.md", "title": ". design doc template"},
-    {"path": "curriculum/week-11-cloud-security-iam-and-misconfig/mini-project/starter/._remediation-template.md", "title": ". remediation template"},
-    {"path": "curriculum/week-11-cloud-security-iam-and-misconfig/mini-project/starter/._scan-log-template.md", "title": ". scan log template"},
-    {"path": "curriculum/week-11-cloud-security-iam-and-misconfig/mini-project/starter/README.md", "title": "Mini-Project Starter — Inventory"},
-    {"path": "curriculum/week-11-cloud-security-iam-and-misconfig/mini-project/starter/design-doc-template.md", "title": "IAM Design Document Template"},
-    {"path": "curriculum/week-11-cloud-security-iam-and-misconfig/mini-project/starter/remediation-template.md", "title": "Remediation Log Template"},
-    {"path": "curriculum/week-11-cloud-security-iam-and-misconfig/mini-project/starter/scan-log-template.md", "title": "Scan Log Template"},
-    {"path": "curriculum/week-11-cloud-security-iam-and-misconfig/quiz.md", "title": "Week 11 — Quiz"},
-    {"path": "curriculum/week-11-cloud-security-iam-and-misconfig/resources.md", "title": "Week 11 — Resources"},
-    {"path": "curriculum/week-12-capstone-vulnerability-discovery-and-disclosure/._README.md", "title": ". README"},
-    {"path": "curriculum/week-12-capstone-vulnerability-discovery-and-disclosure/._resources.md", "title": ". resources"},
-    {"path": "curriculum/week-12-capstone-vulnerability-discovery-and-disclosure/README.md", "title": "Week 12 — Capstone: Vulnerability Discovery and Coordinated Disclosure"},
-    {"path": "curriculum/week-12-capstone-vulnerability-discovery-and-disclosure/challenges/._challenge-01-the-silent-maintainer.md", "title": ". challenge 01 the silent maintainer"},
-    {"path": "curriculum/week-12-capstone-vulnerability-discovery-and-disclosure/challenges/challenge-01-the-silent-maintainer.md", "title": "Challenge 1 — The Silent Maintainer"},
-    {"path": "curriculum/week-12-capstone-vulnerability-discovery-and-disclosure/exercises/._SOLUTIONS.md", "title": ". SOLUTIONS"},
-    {"path": "curriculum/week-12-capstone-vulnerability-discovery-and-disclosure/exercises/SOLUTIONS.md", "title": "Week 12 — Exercise Solutions"},
-    {"path": "curriculum/week-12-capstone-vulnerability-discovery-and-disclosure/lecture-notes/._01-project-selection-and-threat-modelling.md", "title": ". 01 project selection and threat modelling"},
-    {"path": "curriculum/week-12-capstone-vulnerability-discovery-and-disclosure/lecture-notes/._02-the-discovery-workflow-scan-confirm-triage.md", "title": ". 02 the discovery workflow scan confirm triage"},
-    {"path": "curriculum/week-12-capstone-vulnerability-discovery-and-disclosure/lecture-notes/._03-coordinated-disclosure-cve-ghsa-and-certcc.md", "title": ". 03 coordinated disclosure cve ghsa and certcc"},
-    {"path": "curriculum/week-12-capstone-vulnerability-discovery-and-disclosure/lecture-notes/01-project-selection-and-threat-modelling.md", "title": "Lecture 1 — Project Selection and Threat Modelling"},
-    {"path": "curriculum/week-12-capstone-vulnerability-discovery-and-disclosure/lecture-notes/02-the-discovery-workflow-scan-confirm-triage.md", "title": "Lecture 2 — The Discovery Workflow: Scan, Confirm, Triage"},
-    {"path": "curriculum/week-12-capstone-vulnerability-discovery-and-disclosure/lecture-notes/03-coordinated-disclosure-cve-ghsa-and-certcc.md", "title": "Lecture 3 — Coordinated Disclosure: CVE, GHSA, and CERT/CC"},
-    {"path": "curriculum/week-12-capstone-vulnerability-discovery-and-disclosure/resources.md", "title": "Week 12 — Resources"}
+    {
+      "path": "C6-SPRING2025/C6-README-SPRING2025.md",
+      "title": "Course Content - Spring 2025"
+    },
+    {
+      "path": "C6-SPRING2025/C6-RESOURCES/Cryptography-Demo/Commands.md",
+      "title": "Cybersecurity Hashing & Encryption Demos"
+    },
+    {
+      "path": "C6-SPRING2025/C6-RESOURCES/Linux-Fundamentals-Activity/Week2Activity.md",
+      "title": "How to Use VS Code with the Replit File"
+    },
+    {
+      "path": "README.md",
+      "title": "C6 · Cybersecurity Crunch"
+    },
+    {
+      "path": "SYLLABUS.md",
+      "title": "C6 · Cybersecurity Crunch — Full Syllabus"
+    },
+    {
+      "path": "branding/BRAND.md",
+      "title": "C6 · Cybersecurity Crunch — Brand Guide"
+    },
+    {
+      "path": "curriculum/week-01-security-mindset-and-linux-security/README.md",
+      "title": "Week 1 — The Security Mindset and the Linux Security Model"
+    },
+    {
+      "path": "curriculum/week-01-security-mindset-and-linux-security/challenges/README.md",
+      "title": "Week 1 — Challenges"
+    },
+    {
+      "path": "curriculum/week-01-security-mindset-and-linux-security/challenges/challenge-01-overthewire-bandit.md",
+      "title": "Challenge 1 — OverTheWire Bandit, levels 0-5"
+    },
+    {
+      "path": "curriculum/week-01-security-mindset-and-linux-security/exercises/README.md",
+      "title": "Week 1 — Exercises"
+    },
+    {
+      "path": "curriculum/week-01-security-mindset-and-linux-security/exercises/exercise-01-threat-model-your-laptop.md",
+      "title": "Exercise 1 — Threat-model your laptop"
+    },
+    {
+      "path": "curriculum/week-01-security-mindset-and-linux-security/exercises/exercise-02-permissions-and-setuid.md",
+      "title": "Exercise 2 — Permissions and `setuid`"
+    },
+    {
+      "path": "curriculum/week-01-security-mindset-and-linux-security/exercises/exercise-03-read-the-auth-log.md",
+      "title": "Exercise 3 — Read the auth log"
+    },
+    {
+      "path": "curriculum/week-01-security-mindset-and-linux-security/homework.md",
+      "title": "Week 1 Homework"
+    },
+    {
+      "path": "curriculum/week-01-security-mindset-and-linux-security/lecture-notes/01-the-security-mindset-and-the-cia-triad.md",
+      "title": "Lecture 1 — The Security Mindset and the CIA Triad"
+    },
+    {
+      "path": "curriculum/week-01-security-mindset-and-linux-security/lecture-notes/02-the-linux-security-model.md",
+      "title": "Lecture 2 — The Linux Security Model"
+    },
+    {
+      "path": "curriculum/week-01-security-mindset-and-linux-security/mini-project/README.md",
+      "title": "Mini-Project — A Threat Model of a System You Actually Use"
+    },
+    {
+      "path": "curriculum/week-01-security-mindset-and-linux-security/quiz.md",
+      "title": "Week 1 — Quiz"
+    },
+    {
+      "path": "curriculum/week-01-security-mindset-and-linux-security/resources.md",
+      "title": "Week 1 — Resources"
+    },
+    {
+      "path": "curriculum/week-02-networking-for-security/README.md",
+      "title": "Week 2 — Networking for Security"
+    },
+    {
+      "path": "curriculum/week-02-networking-for-security/challenges/README.md",
+      "title": "Week 2 — Challenges"
+    },
+    {
+      "path": "curriculum/week-02-networking-for-security/challenges/challenge-01-decode-a-pcap.md",
+      "title": "Challenge 1 — Decode a Public Sample PCAP"
+    },
+    {
+      "path": "curriculum/week-02-networking-for-security/exercises/README.md",
+      "title": "Week 2 — Exercises"
+    },
+    {
+      "path": "curriculum/week-02-networking-for-security/exercises/exercise-01-capture-your-own-traffic.md",
+      "title": "Exercise 1 — Capture Your Own Traffic"
+    },
+    {
+      "path": "curriculum/week-02-networking-for-security/exercises/exercise-02-tcpdump-puzzles.md",
+      "title": "Exercise 2 — `tcpdump` Puzzles"
+    },
+    {
+      "path": "curriculum/week-02-networking-for-security/exercises/exercise-03-nftables-rules.md",
+      "title": "Exercise 3 — `nftables` Rules"
+    },
+    {
+      "path": "curriculum/week-02-networking-for-security/homework.md",
+      "title": "Week 2 Homework"
+    },
+    {
+      "path": "curriculum/week-02-networking-for-security/lecture-notes/01-tcp-ip-from-a-security-angle.md",
+      "title": "Lecture 1 — TCP/IP from a Security Angle"
+    },
+    {
+      "path": "curriculum/week-02-networking-for-security/lecture-notes/02-reading-packets-with-tcpdump-and-wireshark.md",
+      "title": "Lecture 2 — Reading Packets with `tcpdump` and Wireshark"
+    },
+    {
+      "path": "curriculum/week-02-networking-for-security/lecture-notes/03-firewalls-and-segmentation.md",
+      "title": "Lecture 3 — Firewalls and Segmentation"
+    },
+    {
+      "path": "curriculum/week-02-networking-for-security/mini-project/README.md",
+      "title": "Mini-Project — An Annotated PCAP of Your Own Home Network"
+    },
+    {
+      "path": "curriculum/week-02-networking-for-security/quiz.md",
+      "title": "Week 2 — Quiz"
+    },
+    {
+      "path": "curriculum/week-02-networking-for-security/resources.md",
+      "title": "Week 2 — Resources"
+    },
+    {
+      "path": "curriculum/week-03-threat-modeling-and-risk/README.md",
+      "title": "Week 3 — Threat Modeling and Risk"
+    },
+    {
+      "path": "curriculum/week-03-threat-modeling-and-risk/challenges/README.md",
+      "title": "Week 3 — Challenges"
+    },
+    {
+      "path": "curriculum/week-03-threat-modeling-and-risk/challenges/challenge-01-threat-model-real-oss-project.md",
+      "title": "Challenge 1 — Threat-model a Real Open-source Project"
+    },
+    {
+      "path": "curriculum/week-03-threat-modeling-and-risk/exercises/README.md",
+      "title": "Week 3 — Exercises"
+    },
+    {
+      "path": "curriculum/week-03-threat-modeling-and-risk/exercises/exercise-01-stride-on-todo-app.md",
+      "title": "Exercise 1 — STRIDE on a Todo-list Web App"
+    },
+    {
+      "path": "curriculum/week-03-threat-modeling-and-risk/exercises/exercise-02-attack-tree-for-ssh.md",
+      "title": "Exercise 2 — Attack Tree for \"Compromise an SSH-accessible Linux Server\""
+    },
+    {
+      "path": "curriculum/week-03-threat-modeling-and-risk/exercises/exercise-03-risk-register.md",
+      "title": "Exercise 3 — Build a Risk Register"
+    },
+    {
+      "path": "curriculum/week-03-threat-modeling-and-risk/homework.md",
+      "title": "Week 3 Homework"
+    },
+    {
+      "path": "curriculum/week-03-threat-modeling-and-risk/lecture-notes/01-stride-and-attack-trees.md",
+      "title": "Lecture 1 — STRIDE and Attack Trees"
+    },
+    {
+      "path": "curriculum/week-03-threat-modeling-and-risk/lecture-notes/02-asset-vs-attacker-driven-models.md",
+      "title": "Lecture 2 — Asset-Driven vs. Attacker-Driven Models"
+    },
+    {
+      "path": "curriculum/week-03-threat-modeling-and-risk/lecture-notes/03-risk-likelihood-times-impact-and-its-limits.md",
+      "title": "Lecture 3 — `Risk = Likelihood × Impact` and its Limits"
+    },
+    {
+      "path": "curriculum/week-03-threat-modeling-and-risk/mini-project/README.md",
+      "title": "Mini-Project — A Full Threat Model of a Real System You Use"
+    },
+    {
+      "path": "curriculum/week-03-threat-modeling-and-risk/quiz.md",
+      "title": "Week 3 — Quiz"
+    },
+    {
+      "path": "curriculum/week-03-threat-modeling-and-risk/resources.md",
+      "title": "Week 3 — Resources"
+    },
+    {
+      "path": "curriculum/week-04-owasp-top-10-python/README.md",
+      "title": "Week 4 — OWASP Top 10 in Python"
+    },
+    {
+      "path": "curriculum/week-04-owasp-top-10-python/challenges/README.md",
+      "title": "Week 4 — Challenges"
+    },
+    {
+      "path": "curriculum/week-04-owasp-top-10-python/challenges/challenge-01-audit-flask-app.md",
+      "title": "Challenge 1 — Audit a Flask App for the OWASP Top 10"
+    },
+    {
+      "path": "curriculum/week-04-owasp-top-10-python/exercises/README.md",
+      "title": "Week 4 — Exercises"
+    },
+    {
+      "path": "curriculum/week-04-owasp-top-10-python/exercises/exercise-01-injection-and-access-control.md",
+      "title": "Exercise 1 — Injection and Broken Access Control"
+    },
+    {
+      "path": "curriculum/week-04-owasp-top-10-python/exercises/exercise-02-crypto-and-auth.md",
+      "title": "Exercise 2 — Cryptographic Failures and Authentication Failures"
+    },
+    {
+      "path": "curriculum/week-04-owasp-top-10-python/exercises/exercise-03-ssrf-and-deserialisation.md",
+      "title": "Exercise 3 — SSRF and Deserialisation"
+    },
+    {
+      "path": "curriculum/week-04-owasp-top-10-python/homework.md",
+      "title": "Week 4 Homework"
+    },
+    {
+      "path": "curriculum/week-04-owasp-top-10-python/lecture-notes/01-injection-broken-access-broken-auth.md",
+      "title": "Lecture 1 — Injection, Broken Access Control, and Authentication Failures"
+    },
+    {
+      "path": "curriculum/week-04-owasp-top-10-python/lecture-notes/02-crypto-failures-and-misconfig.md",
+      "title": "Lecture 2 — Cryptographic Failures, Misconfiguration, and Insecure Design"
+    },
+    {
+      "path": "curriculum/week-04-owasp-top-10-python/lecture-notes/03-the-rest-vulnerable-components-logging-ssrf.md",
+      "title": "Lecture 3 — The Rest: Vulnerable Components, Logging, SSRF, Integrity"
+    },
+    {
+      "path": "curriculum/week-04-owasp-top-10-python/mini-project/README.md",
+      "title": "Mini-Project — Patch the OWASP Top 10 in a Deliberately Vulnerable Python App"
+    },
+    {
+      "path": "curriculum/week-04-owasp-top-10-python/quiz.md",
+      "title": "Week 4 — Quiz"
+    },
+    {
+      "path": "curriculum/week-04-owasp-top-10-python/resources.md",
+      "title": "Week 4 — Resources"
+    },
+    {
+      "path": "curriculum/week-05-secure-coding-python/README.md",
+      "title": "Week 5 — Secure Coding in Python"
+    },
+    {
+      "path": "curriculum/week-05-secure-coding-python/challenges/README.md",
+      "title": "Week 5 — Challenges"
+    },
+    {
+      "path": "curriculum/week-05-secure-coding-python/challenges/challenge-01-audit-your-c1-mini-project.md",
+      "title": "Challenge 1 — Audit Your Own C1 Mini-Project"
+    },
+    {
+      "path": "curriculum/week-05-secure-coding-python/exercises/README.md",
+      "title": "Week 5 — Exercises"
+    },
+    {
+      "path": "curriculum/week-05-secure-coding-python/exercises/exercise-01-pickle-rce.md",
+      "title": "Exercise 1 — Pickle RCE: Build It, Break It, Patch It"
+    },
+    {
+      "path": "curriculum/week-05-secure-coding-python/exercises/exercise-02-redos-attack.md",
+      "title": "Exercise 2 — ReDoS: Catastrophic Backtracking and Three Fixes"
+    },
+    {
+      "path": "curriculum/week-05-secure-coding-python/exercises/exercise-03-run-bandit-semgrep.md",
+      "title": "Exercise 3 — First-Run bandit, semgrep, pip-audit"
+    },
+    {
+      "path": "curriculum/week-05-secure-coding-python/homework.md",
+      "title": "Week 5 Homework"
+    },
+    {
+      "path": "curriculum/week-05-secure-coding-python/lecture-notes/01-the-deserialization-trap-pickle-yaml.md",
+      "title": "Lecture 1 — The Deserialization Trap: pickle, yaml, and Friends"
+    },
+    {
+      "path": "curriculum/week-05-secure-coding-python/lecture-notes/02-ssrf-redos-and-the-stdlib-footguns.md",
+      "title": "Lecture 2 — SSRF, ReDoS, and the Stdlib Footguns"
+    },
+    {
+      "path": "curriculum/week-05-secure-coding-python/lecture-notes/03-bandit-semgrep-pip-audit-in-CI.md",
+      "title": "Lecture 3 — bandit, semgrep, pip-audit in CI"
+    },
+    {
+      "path": "curriculum/week-05-secure-coding-python/mini-project/README.md",
+      "title": "Mini-Project — Audit a Real Python Codebase with bandit + semgrep + pip-audit"
+    },
+    {
+      "path": "curriculum/week-05-secure-coding-python/quiz.md",
+      "title": "Week 5 — Quiz"
+    },
+    {
+      "path": "curriculum/week-05-secure-coding-python/resources.md",
+      "title": "Week 5 — Resources"
+    },
+    {
+      "path": "curriculum/week-06-code-review-for-security/README.md",
+      "title": "Week 6 — Code Review for Security"
+    },
+    {
+      "path": "curriculum/week-06-code-review-for-security/challenges/README.md",
+      "title": "Week 6 — Challenges"
+    },
+    {
+      "path": "curriculum/week-06-code-review-for-security/challenges/challenge-01-audit-an-OSS-PR.md",
+      "title": "Challenge 1 — Audit an OSS PR"
+    },
+    {
+      "path": "curriculum/week-06-code-review-for-security/exercises/README.md",
+      "title": "Week 6 — Exercises"
+    },
+    {
+      "path": "curriculum/week-06-code-review-for-security/exercises/exercise-01-review-a-real-pr.md",
+      "title": "Exercise 1 — Review a Real Public PR"
+    },
+    {
+      "path": "curriculum/week-06-code-review-for-security/exercises/exercise-02-spot-the-pattern.md",
+      "title": "Exercise 2 — Spot the Pattern"
+    },
+    {
+      "path": "curriculum/week-06-code-review-for-security/exercises/exercise-03-checklist-vs-model.md",
+      "title": "Exercise 3 — Checklist vs. Model"
+    },
+    {
+      "path": "curriculum/week-06-code-review-for-security/homework.md",
+      "title": "Week 6 Homework"
+    },
+    {
+      "path": "curriculum/week-06-code-review-for-security/lecture-notes/01-reviewing-prs-with-a-security-lens.md",
+      "title": "Lecture 1 — Reviewing PRs with a Security Lens"
+    },
+    {
+      "path": "curriculum/week-06-code-review-for-security/lecture-notes/02-pattern-matching-for-vulnerability-classes.md",
+      "title": "Lecture 2 — Pattern Matching for Vulnerability Classes"
+    },
+    {
+      "path": "curriculum/week-06-code-review-for-security/lecture-notes/03-model-based-vs-checklist-based-review.md",
+      "title": "Lecture 3 — Model-Based vs. Checklist-Based Review"
+    },
+    {
+      "path": "curriculum/week-06-code-review-for-security/mini-project/README.md",
+      "title": "Mini-Project — Full Security Code Review on a Real OSS PR"
+    },
+    {
+      "path": "curriculum/week-06-code-review-for-security/quiz.md",
+      "title": "Week 6 — Quiz"
+    },
+    {
+      "path": "curriculum/week-06-code-review-for-security/resources.md",
+      "title": "Week 6 — Resources"
+    },
+    {
+      "path": "curriculum/week-07-authorized-recon-and-scanning/README.md",
+      "title": "Week 7 — Authorized Recon and Scanning"
+    },
+    {
+      "path": "curriculum/week-07-authorized-recon-and-scanning/challenges/challenge-01-write-a-recon-runbook.md",
+      "title": "Challenge 1 — Write a Recon Runbook"
+    },
+    {
+      "path": "curriculum/week-07-authorized-recon-and-scanning/exercises/SOLUTIONS.md",
+      "title": "Week 7 — Exercise Solutions"
+    },
+    {
+      "path": "curriculum/week-07-authorized-recon-and-scanning/exercises/exercise-01-scan-your-own-host.md",
+      "title": "Exercise 1 — Scan Your Own Host"
+    },
+    {
+      "path": "curriculum/week-07-authorized-recon-and-scanning/exercises/exercise-02-nse-scripts-on-vulnerable-vm.md",
+      "title": "Exercise 2 — NSE Scripts on a Vulnerable VM You Own"
+    },
+    {
+      "path": "curriculum/week-07-authorized-recon-and-scanning/homework.md",
+      "title": "Week 7 Homework"
+    },
+    {
+      "path": "curriculum/week-07-authorized-recon-and-scanning/lecture-notes/01-rules-of-engagement-and-scope.md",
+      "title": "Lecture 1 — Rules of Engagement and Scope"
+    },
+    {
+      "path": "curriculum/week-07-authorized-recon-and-scanning/lecture-notes/02-host-discovery-and-port-scanning.md",
+      "title": "Lecture 2 — Host Discovery and Port Scanning"
+    },
+    {
+      "path": "curriculum/week-07-authorized-recon-and-scanning/lecture-notes/03-service-detection-and-fingerprinting.md",
+      "title": "Lecture 3 — Service Detection, NSE, and OS Fingerprinting"
+    },
+    {
+      "path": "curriculum/week-07-authorized-recon-and-scanning/mini-project/README.md",
+      "title": "Mini-Project — Full Authorised Recon Report on a Host You Own"
+    },
+    {
+      "path": "curriculum/week-07-authorized-recon-and-scanning/quiz.md",
+      "title": "Week 7 — Quiz"
+    },
+    {
+      "path": "curriculum/week-07-authorized-recon-and-scanning/resources.md",
+      "title": "Week 7 — Resources"
+    },
+    {
+      "path": "curriculum/week-08-web-application-security-hands-on/README.md",
+      "title": "Week 8 — Web Application Security, Hands-On"
+    },
+    {
+      "path": "curriculum/week-08-web-application-security-hands-on/challenges/challenge-01-csp-design.md",
+      "title": "Challenge 1 — Design a Content Security Policy From Scratch"
+    },
+    {
+      "path": "curriculum/week-08-web-application-security-hands-on/challenges/challenge-02-zap-vs-burp-finding-comparison.md",
+      "title": "Challenge 2 — ZAP vs Burp Community: A Comparative Finding Report"
+    },
+    {
+      "path": "curriculum/week-08-web-application-security-hands-on/exercises/SOLUTIONS.md",
+      "title": "Exercises — Solutions"
+    },
+    {
+      "path": "curriculum/week-08-web-application-security-hands-on/exercises/exercise-01-stand-up-the-lab.md",
+      "title": "Exercise 1 — Stand Up the Lab and Configure the Proxy"
+    },
+    {
+      "path": "curriculum/week-08-web-application-security-hands-on/exercises/exercise-02-exploit-the-top10-classes.md",
+      "title": "Exercise 2 — Exploit Each Top-10 Class Against vuln_lab"
+    },
+    {
+      "path": "curriculum/week-08-web-application-security-hands-on/homework.md",
+      "title": "Week 8 Homework"
+    },
+    {
+      "path": "curriculum/week-08-web-application-security-hands-on/lecture-notes/01-intercepting-proxy-and-the-lab.md",
+      "title": "Lecture 1 — The Intercepting Proxy and the Lab"
+    },
+    {
+      "path": "curriculum/week-08-web-application-security-hands-on/lecture-notes/02-exploit-walkthrough.md",
+      "title": "Lecture 2 — Exploit Walkthrough"
+    },
+    {
+      "path": "curriculum/week-08-web-application-security-hands-on/lecture-notes/03-defence-csp-patches-and-regression.md",
+      "title": "Lecture 3 — Defence, CSP, Patches, and Regression"
+    },
+    {
+      "path": "curriculum/week-08-web-application-security-hands-on/mini-project/README.md",
+      "title": "Mini-Project — Build, Exploit, and Ship the Patched vuln_lab"
+    },
+    {
+      "path": "curriculum/week-08-web-application-security-hands-on/mini-project/starter/README.md",
+      "title": "vuln_lab - starter"
+    },
+    {
+      "path": "curriculum/week-08-web-application-security-hands-on/quiz.md",
+      "title": "Week 8 — Quiz"
+    },
+    {
+      "path": "curriculum/week-08-web-application-security-hands-on/resources.md",
+      "title": "Week 8 — Resources"
+    },
+    {
+      "path": "curriculum/week-09-incident-response-and-log-forensics/README.md",
+      "title": "Week 9 — Incident Response and Log Forensics"
+    },
+    {
+      "path": "curriculum/week-09-incident-response-and-log-forensics/challenges/challenge-01-attck-mapping.md",
+      "title": "Challenge 1 — MITRE ATT&CK Mapping from Evidence Pointers"
+    },
+    {
+      "path": "curriculum/week-09-incident-response-and-log-forensics/challenges/challenge-02-acquisition-runbook.md",
+      "title": "Challenge 2 — Write a Memory-Acquisition Runbook for Your Own Laptop"
+    },
+    {
+      "path": "curriculum/week-09-incident-response-and-log-forensics/exercises/SOLUTIONS.md",
+      "title": "Week 9 — Exercise Solutions"
+    },
+    {
+      "path": "curriculum/week-09-incident-response-and-log-forensics/exercises/exercise-01-first-30-minutes.md",
+      "title": "Exercise 1 — Walk the First-Thirty-Minutes Checklist"
+    },
+    {
+      "path": "curriculum/week-09-incident-response-and-log-forensics/homework.md",
+      "title": "Week 9 — Homework"
+    },
+    {
+      "path": "curriculum/week-09-incident-response-and-log-forensics/lecture-notes/01-ir-lifecycle-and-first-30-minutes.md",
+      "title": "Lecture 1 — The Incident Response Lifecycle and the First Thirty Minutes"
+    },
+    {
+      "path": "curriculum/week-09-incident-response-and-log-forensics/lecture-notes/02-linux-log-forensics.md",
+      "title": "Lecture 2 — Linux Log Forensics"
+    },
+    {
+      "path": "curriculum/week-09-incident-response-and-log-forensics/lecture-notes/03-memory-acquisition-and-chain-of-custody.md",
+      "title": "Lecture 3 — Memory Acquisition, Chain of Custody, and the Post-Incident Report"
+    },
+    {
+      "path": "curriculum/week-09-incident-response-and-log-forensics/mini-project/README.md",
+      "title": "Mini-Project — IR Drill on the Simulated Compromise of `web-prod-02`"
+    },
+    {
+      "path": "curriculum/week-09-incident-response-and-log-forensics/mini-project/starter/README.md",
+      "title": "Starter — IR primary handoff brief"
+    },
+    {
+      "path": "curriculum/week-09-incident-response-and-log-forensics/mini-project/starter/attck-map-template.md",
+      "title": "MITRE ATT&CK Mapping Template — IR-2026-014"
+    },
+    {
+      "path": "curriculum/week-09-incident-response-and-log-forensics/mini-project/starter/custody-log-template.md",
+      "title": "Chain-of-custody log — IR-2026-014"
+    },
+    {
+      "path": "curriculum/week-09-incident-response-and-log-forensics/mini-project/starter/post-incident-template.md",
+      "title": "Post-Incident Write-Up Template — IR-2026-014 — Suspected Compromise of web-prod-02"
+    },
+    {
+      "path": "curriculum/week-09-incident-response-and-log-forensics/quiz.md",
+      "title": "Week 9 — Quiz"
+    },
+    {
+      "path": "curriculum/week-09-incident-response-and-log-forensics/resources.md",
+      "title": "Week 9 — Resources"
+    },
+    {
+      "path": "curriculum/week-10-network-defense-firewalls-ids-vpn/README.md",
+      "title": "Week 10 — Network Defence: Firewalls, IDS, and VPN"
+    },
+    {
+      "path": "curriculum/week-10-network-defense-firewalls-ids-vpn/challenges/challenge-01-egress-breakout.md",
+      "title": "Challenge 1 — Egress Breakout"
+    },
+    {
+      "path": "curriculum/week-10-network-defense-firewalls-ids-vpn/challenges/challenge-02-segmentation-blueprint.md",
+      "title": "Challenge 2 — Segmentation Blueprint for a Small Office"
+    },
+    {
+      "path": "curriculum/week-10-network-defense-firewalls-ids-vpn/exercises/SOLUTIONS.md",
+      "title": "Week 10 — Exercise Solutions"
+    },
+    {
+      "path": "curriculum/week-10-network-defense-firewalls-ids-vpn/homework.md",
+      "title": "Week 10 — Homework"
+    },
+    {
+      "path": "curriculum/week-10-network-defense-firewalls-ids-vpn/lecture-notes/01-stateful-firewalls-and-nftables.md",
+      "title": "Lecture 1 — Stateful Firewalls and nftables"
+    },
+    {
+      "path": "curriculum/week-10-network-defense-firewalls-ids-vpn/lecture-notes/02-suricata-ids-and-et-open.md",
+      "title": "Lecture 2 — Suricata IDS and the Emerging Threats Open Ruleset"
+    },
+    {
+      "path": "curriculum/week-10-network-defense-firewalls-ids-vpn/lecture-notes/03-wireguard-and-network-segmentation.md",
+      "title": "Lecture 3 — WireGuard and Network Segmentation"
+    },
+    {
+      "path": "curriculum/week-10-network-defense-firewalls-ids-vpn/mini-project/README.md",
+      "title": "Mini-Project — Home / Office Network Defence Plan"
+    },
+    {
+      "path": "curriculum/week-10-network-defense-firewalls-ids-vpn/mini-project/starter/README.md",
+      "title": "Mini-Project Starter Files"
+    },
+    {
+      "path": "curriculum/week-10-network-defense-firewalls-ids-vpn/mini-project/starter/allowed-flows-template.md",
+      "title": "Allowed-Flow Matrix — TEMPLATE"
+    },
+    {
+      "path": "curriculum/week-10-network-defense-firewalls-ids-vpn/mini-project/starter/runbook-template.md",
+      "title": "Runbook — TEMPLATE"
+    },
+    {
+      "path": "curriculum/week-10-network-defense-firewalls-ids-vpn/mini-project/starter/topology-template.md",
+      "title": "Topology and Addressing Plan — TEMPLATE"
+    },
+    {
+      "path": "curriculum/week-10-network-defense-firewalls-ids-vpn/quiz.md",
+      "title": "Week 10 — Quiz"
+    },
+    {
+      "path": "curriculum/week-10-network-defense-firewalls-ids-vpn/resources.md",
+      "title": "Week 10 — Resources"
+    },
+    {
+      "path": "curriculum/week-11-cloud-security-iam-and-misconfig/README.md",
+      "title": "Week 11 — Cloud Security: IAM and Misconfiguration"
+    },
+    {
+      "path": "curriculum/week-11-cloud-security-iam-and-misconfig/challenges/challenge-01-rotate-the-keys.md",
+      "title": "Challenge 1 — Rotate the Keys"
+    },
+    {
+      "path": "curriculum/week-11-cloud-security-iam-and-misconfig/challenges/challenge-02-cross-account-role-trust.md",
+      "title": "Challenge 2 — Cross-Account Role Trust"
+    },
+    {
+      "path": "curriculum/week-11-cloud-security-iam-and-misconfig/exercises/SOLUTIONS.md",
+      "title": "Week 11 — Exercise Solutions"
+    },
+    {
+      "path": "curriculum/week-11-cloud-security-iam-and-misconfig/homework.md",
+      "title": "Week 11 — Homework"
+    },
+    {
+      "path": "curriculum/week-11-cloud-security-iam-and-misconfig/lecture-notes/01-iam-fundamentals-and-aws-policy-language.md",
+      "title": "Lecture 1 — IAM Fundamentals and the AWS Policy Language"
+    },
+    {
+      "path": "curriculum/week-11-cloud-security-iam-and-misconfig/lecture-notes/02-identity-resource-abac-and-scps.md",
+      "title": "Lecture 2 — Identity-, Resource-, Attribute-Based Policies and Service Control Policies"
+    },
+    {
+      "path": "curriculum/week-11-cloud-security-iam-and-misconfig/lecture-notes/03-misconfig-scanning-prowler-checkov-scoutsuite.md",
+      "title": "Lecture 3 — Misconfiguration Scanning with Prowler, Checkov, and ScoutSuite"
+    },
+    {
+      "path": "curriculum/week-11-cloud-security-iam-and-misconfig/mini-project/README.md",
+      "title": "Week 11 — Mini-Project: Scan, Triage, Remediate"
+    },
+    {
+      "path": "curriculum/week-11-cloud-security-iam-and-misconfig/mini-project/starter/README.md",
+      "title": "Mini-Project Starter — Inventory"
+    },
+    {
+      "path": "curriculum/week-11-cloud-security-iam-and-misconfig/mini-project/starter/design-doc-template.md",
+      "title": "IAM Design Document Template"
+    },
+    {
+      "path": "curriculum/week-11-cloud-security-iam-and-misconfig/mini-project/starter/remediation-template.md",
+      "title": "Remediation Log Template"
+    },
+    {
+      "path": "curriculum/week-11-cloud-security-iam-and-misconfig/mini-project/starter/scan-log-template.md",
+      "title": "Scan Log Template"
+    },
+    {
+      "path": "curriculum/week-11-cloud-security-iam-and-misconfig/quiz.md",
+      "title": "Week 11 — Quiz"
+    },
+    {
+      "path": "curriculum/week-11-cloud-security-iam-and-misconfig/resources.md",
+      "title": "Week 11 — Resources"
+    },
+    {
+      "path": "curriculum/week-12-capstone-vulnerability-discovery-and-disclosure/README.md",
+      "title": "Week 12 — Capstone: Vulnerability Discovery and Coordinated Disclosure"
+    },
+    {
+      "path": "curriculum/week-12-capstone-vulnerability-discovery-and-disclosure/challenges/challenge-01-the-silent-maintainer.md",
+      "title": "Challenge 1 — The Silent Maintainer"
+    },
+    {
+      "path": "curriculum/week-12-capstone-vulnerability-discovery-and-disclosure/exercises/SOLUTIONS.md",
+      "title": "Week 12 — Exercise Solutions"
+    },
+    {
+      "path": "curriculum/week-12-capstone-vulnerability-discovery-and-disclosure/lecture-notes/01-project-selection-and-threat-modelling.md",
+      "title": "Lecture 1 — Project Selection and Threat Modelling"
+    },
+    {
+      "path": "curriculum/week-12-capstone-vulnerability-discovery-and-disclosure/lecture-notes/02-the-discovery-workflow-scan-confirm-triage.md",
+      "title": "Lecture 2 — The Discovery Workflow: Scan, Confirm, Triage"
+    },
+    {
+      "path": "curriculum/week-12-capstone-vulnerability-discovery-and-disclosure/lecture-notes/03-coordinated-disclosure-cve-ghsa-and-certcc.md",
+      "title": "Lecture 3 — Coordinated Disclosure: CVE, GHSA, and CERT/CC"
+    },
+    {
+      "path": "curriculum/week-12-capstone-vulnerability-discovery-and-disclosure/resources.md",
+      "title": "Week 12 — Resources"
+    }
   ]
 }
