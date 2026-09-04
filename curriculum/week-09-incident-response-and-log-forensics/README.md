@@ -57,6 +57,16 @@ By the end of this week, you will be able to:
 
 ---
 
+## Standards this week meets
+
+| Bar | What this week is measured against |
+| --- | --- |
+| University | `CS 4235` — apply the standard incident-response lifecycle in order, reconstruct the timeline of a compromise from system and application logs, acquire volatile evidence in order of volatility, and write the post-incident report. |
+| Industry | Take the page at two in the morning, decide inside thirty minutes whether it is real, contain it without destroying the evidence, and hand the organisation a timeline, an indicator list and a root cause it can act on. |
+| Beyond the bar | Evidence integrity is graded rather than mentioned — every artefact hashed at the moment of acquisition, entered in a custody log with operator, tool version and authorisation reference, and re-verified at every transfer, with the submission failed if an artefact arrives without its hash — `mini-project/starter/custody-log-template.md` |
+
+---
+
 ## Prerequisites
 
 - **Weeks 1 through 8 completed.** Week 1 introduced the Linux baseline and the security mindset; Week 3 introduced threat modelling, which is the inverse of the post-incident root-cause analysis you will do here; Week 7 covered authorised reconnaissance, whose detective counterpart you will study this week. Week 8 produced the *kind* of compromised application whose post-incident logs you will now read.

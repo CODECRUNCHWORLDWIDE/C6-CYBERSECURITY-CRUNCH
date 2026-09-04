@@ -53,6 +53,16 @@ By the end of this week, you will be able to:
 
 ---
 
+## Standards this week meets
+
+| Bar | What this week is measured against |
+| --- | --- |
+| University | `CS 161` — perform host discovery and port, service and version detection against a networked target, reason about the traffic and the alerting each mode generates, and interpret and parse the scanner's structured output. |
+| Industry | Be handed an address range and a deadline, and produce in order the signed scope document, the scan plan, the execution log, the triaged findings and the summary the engineering lead can read in five minutes. |
+| Beyond the bar | The authorisation document comes before the tool — the statutes by name and section, the published charging policy and its conditions, the escalation contacts, the emergency stop and the data-handling terms, all written and signed before a packet leaves the machine — `lecture-notes/01-rules-of-engagement-and-scope.md` |
+
+---
+
 ## Prerequisites
 
 - **Weeks 1 through 6 completed.** You should be comfortable on a Linux command line, familiar with the OSI / TCP-IP layer model from Week 2, and able to read a threat model.

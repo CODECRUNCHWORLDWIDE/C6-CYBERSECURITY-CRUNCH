@@ -42,6 +42,16 @@ By the end of this week, you will be able to:
 
 ---
 
+## Standards this week meets
+
+| Bar | What this week is measured against |
+| --- | --- |
+| University | `CS 4235` — produce a threat model of a system: draw the data-flow diagram with its trust boundaries, apply STRIDE per element and per flow, decompose a stated attacker goal into an attack tree, and rank what you find by risk. |
+| Industry | Sit with a design nobody has attacked yet and produce the written argument a senior engineer will sign: what we are building, what can go wrong, what we will and will not defend against, and why. |
+| Beyond the bar | The week does not stop at the model — it hands over the artefact that outlives it, a risk register carrying an owner, a status, a mitigation, a residual risk and a review cadence on every row — `exercises/exercise-03-risk-register.md` |
+
+---
+
 ## Prerequisites
 
 - **Weeks 1 and 2 completed.** You should know what `setuid`, `iptables`, and `tcpdump` are without looking them up.

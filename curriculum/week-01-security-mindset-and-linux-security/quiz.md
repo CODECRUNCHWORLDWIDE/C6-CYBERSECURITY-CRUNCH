@@ -11,6 +11,13 @@ Ten questions. Lectures closed. Aim for 9/10. The questions are written to be un
 - C) Containment, Integrity, Auditing
 - D) Confidentiality, Identity, Authorization
 
+<details>
+<summary>Answer</summary>
+
+**B** — Confidentiality, Integrity, Availability. Authentication, authorization, accountability are related but separate properties; see Lecture 1 §2.
+
+</details>
+
 ---
 
 **Q2.** Which of the following is a *vulnerability*, not a threat?
@@ -19,6 +26,13 @@ Ten questions. Lectures closed. Aim for 9/10. The questions are written to be un
 - B) An employee who is about to be laid off.
 - C) An unpatched CVE in your reverse proxy.
 - D) A regional power outage affecting your data center.
+
+<details>
+<summary>Answer</summary>
+
+**C** — A vulnerability is a weakness in your system. A, B, and D are *threats* (potential causes of harm). The discipline of distinguishing the two is in Lecture 1 §3.
+
+</details>
 
 ---
 
@@ -29,6 +43,13 @@ Ten questions. Lectures closed. Aim for 9/10. The questions are written to be un
 - C) Reconnaissance
 - D) Replay
 
+<details>
+<summary>Answer</summary>
+
+**B** — Repudiation. The threat is the user denying they performed an action; the mitigation is logging and signed audit trails.
+
+</details>
+
 ---
 
 **Q4.** A file is listed as `-rwsr-xr-x 1 root root  ...  /usr/bin/passwd`. The `s` in the owner-execute slot means:
@@ -37,6 +58,13 @@ Ten questions. Lectures closed. Aim for 9/10. The questions are written to be un
 - B) The file has a "shared" attribute and may be edited by group members.
 - C) The file is `setuid`; when executed, the process runs with the file owner's effective UID.
 - D) The file is in "supervisor" mode and requires sudo to run.
+
+<details>
+<summary>Answer</summary>
+
+**C** — `setuid`. The bit's mechanic — process runs with file owner's effective UID — is the entire reason `passwd` works for unprivileged users and the entire reason every bug in `passwd` is a privilege escalation.
+
+</details>
 
 ---
 
@@ -47,6 +75,13 @@ Ten questions. Lectures closed. Aim for 9/10. The questions are written to be un
 - C) Because `sudo` always logs `NOPASSWD` invocations as suspicious in `/var/log/auth.log`.
 - D) Because `NOPASSWD` bypasses SELinux.
 
+<details>
+<summary>Answer</summary>
+
+**B** — The password requirement is the second factor against a stolen session. `NOPASSWD: ALL` removes it. A is false; C is false; D is false (sudo and SELinux are independent layers).
+
+</details>
+
 ---
 
 **Q6.** `CAP_NET_BIND_SERVICE` grants which specific privilege?
@@ -55,6 +90,13 @@ Ten questions. Lectures closed. Aim for 9/10. The questions are written to be un
 - B) The ability to capture raw packets on any interface.
 - C) The ability to bind to TCP and UDP ports below 1024.
 - D) The ability to modify firewall rules.
+
+<details>
+<summary>Answer</summary>
+
+**C** — Bind to ports below 1024. This is exactly the capability you give a web server instead of running it as root.
+
+</details>
 
 ---
 
@@ -67,6 +109,13 @@ Ten questions. Lectures closed. Aim for 9/10. The questions are written to be un
 
 (Both A and B are plausible depending on the system; choose the one Lecture 2 emphasizes.)
 
+<details>
+<summary>Answer</summary>
+
+**B** — MAC (SELinux or AppArmor). The point of MAC is that it constrains even root according to the policy.
+
+</details>
+
 ---
 
 **Q8.** On a Debian/Ubuntu system, where do `sshd` and `sudo` write authentication events by default?
@@ -75,6 +124,13 @@ Ten questions. Lectures closed. Aim for 9/10. The questions are written to be un
 - B) `/var/log/auth.log`
 - C) `/var/log/secure`
 - D) `/etc/audit/audit.log`
+
+<details>
+<summary>Answer</summary>
+
+**B** — `/var/log/auth.log` on Debian/Ubuntu. `/var/log/secure` is the RHEL/Fedora equivalent (D is wrong for the default config; auditd is opt-in additional logging).
+
+</details>
 
 ---
 
@@ -85,6 +141,13 @@ Ten questions. Lectures closed. Aim for 9/10. The questions are written to be un
 - C) Identify, Protect, Detect, Respond.
 - D) Confidentiality, Integrity, Availability, Accountability.
 
+<details>
+<summary>Answer</summary>
+
+**B** — Shostack's four questions. C is the NIST CSF functions (without "Govern" or "Recover"). D is CIA plus accountability.
+
+</details>
+
 ---
 
 **Q10.** A directory is `drwxrwxrwt` (mode 1777). The trailing `t` (sticky bit) on a world-writable directory prevents:
@@ -94,24 +157,13 @@ Ten questions. Lectures closed. Aim for 9/10. The questions are written to be un
 - C) Users from deleting or renaming files they do not own (only the file's owner or root may unlink).
 - D) The directory from being listed by `ls`.
 
----
-
-## Answer key
-
 <details>
-<summary>Click to reveal</summary>
+<summary>Answer</summary>
 
-1. **B** — Confidentiality, Integrity, Availability. Authentication, authorization, accountability are related but separate properties; see Lecture 1 §2.
-2. **C** — A vulnerability is a weakness in your system. A, B, and D are *threats* (potential causes of harm). The discipline of distinguishing the two is in Lecture 1 §3.
-3. **B** — Repudiation. The threat is the user denying they performed an action; the mitigation is logging and signed audit trails.
-4. **C** — `setuid`. The bit's mechanic — process runs with file owner's effective UID — is the entire reason `passwd` works for unprivileged users and the entire reason every bug in `passwd` is a privilege escalation.
-5. **B** — The password requirement is the second factor against a stolen session. `NOPASSWD: ALL` removes it. A is false; C is false; D is false (sudo and SELinux are independent layers).
-6. **C** — Bind to ports below 1024. This is exactly the capability you give a web server instead of running it as root.
-7. **B** — MAC (SELinux or AppArmor). The point of MAC is that it constrains even root according to the policy.
-8. **B** — `/var/log/auth.log` on Debian/Ubuntu. `/var/log/secure` is the RHEL/Fedora equivalent (D is wrong for the default config; auditd is opt-in additional logging).
-9. **B** — Shostack's four questions. C is the NIST CSF functions (without "Govern" or "Recover"). D is CIA plus accountability.
-10. **C** — Only the file owner (or root) may unlink. This is exactly what protects `/tmp` from one user wiping another user's files.
+**C** — Only the file owner (or root) may unlink. This is exactly what protects `/tmp` from one user wiping another user's files.
 
 </details>
 
 If under 7, re-read the lectures. If 9+, you are ready for the [homework](./homework.md).
+
+---

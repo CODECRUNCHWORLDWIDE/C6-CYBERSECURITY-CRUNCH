@@ -41,6 +41,16 @@ By the end of this week, you will be able to:
 
 ---
 
+## Standards this week meets
+
+| Bar | What this week is measured against |
+| --- | --- |
+| University | `CNT 4713` — read addressing and CIDR fluently, walk the TCP three-way handshake at flag level and the state machine around it, explain DNS resolution and what TLS does and does not conceal, and capture and interpret live traffic on an interface. |
+| Industry | Take a capture off a host and answer, without guessing, what the traffic is, where it is going and whether it should be happening — then write the firewall rule that stops the part that should not. |
+| Beyond the bar | Ten minutes of the learner's own live network, captured and annotated protocol family by protocol family into an artefact a stranger can read — neither a networks section nor a first security job asks anyone to explain their own traffic to a reader — `mini-project/README.md` |
+
+---
+
 ## Prerequisites
 
 - **Week 1** completed. The threat-modeling vocabulary (asset, threat, vulnerability, risk; STRIDE) is assumed.

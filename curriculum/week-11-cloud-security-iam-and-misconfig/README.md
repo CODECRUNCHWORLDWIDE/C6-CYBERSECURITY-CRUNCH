@@ -76,6 +76,16 @@ By the end of this week, you will be able to:
 
 ---
 
+## Standards this week meets
+
+| Bar | What this week is measured against |
+| --- | --- |
+| University | `CIS 4360` — apply access control and least privilege to a real system: read a policy line by line and say what it permits and denies, trace the evaluation order that resolves a request, and write the guardrail that bounds what any policy beneath it can grant. |
+| Industry | Inherit an account somebody else grew, scan it, triage the findings by severity and exploitability, remediate each one as a reviewed change rather than a console click, then rescan and show the before-and-after counts. |
+| Beyond the bar | The week rehearses the incident nobody schedules — a live access key is already public, and the learner works the rotation, the revocation and the blast-radius assessment against the clock — `challenges/challenge-01-rotate-the-keys.md` |
+
+---
+
 ## Prerequisites
 
 - **Weeks 1 through 10 completed.** Week 10 introduced the discipline of writing rule files as code under version control; the same discipline applies to IAM policies. Week 4 (threat modelling) and Week 9 (forensics) inform how the learner thinks about which controls matter most.

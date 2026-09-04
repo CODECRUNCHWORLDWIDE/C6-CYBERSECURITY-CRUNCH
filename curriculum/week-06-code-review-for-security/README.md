@@ -49,6 +49,16 @@ By the end of this week, you will be able to:
 
 ---
 
+## Standards this week meets
+
+| Bar | What this week is measured against |
+| --- | --- |
+| University | `CS 4235` — review an implementation you did not write for security defects, distinguish a checklist-driven pass from a model-driven one and say when each fails, and justify every finding against a named weakness class. |
+| Industry | Hold an approval in a review queue: read the diff, decide inside half an hour whether it is safe to ship, and write the comment that gets the bug fixed before the merge instead of after the deploy. |
+| Beyond the bar | A drill in pure pattern recognition — twelve diff hunks, some hazardous and some not, with the answer key published in the same file so the learner grades their own misses the minute they finish — `exercises/exercise-02-spot-the-pattern.md` |
+
+---
+
 ## Prerequisites
 
 - **Weeks 1, 2, 3, 4, and 5 completed.** You should be comfortable threat-modeling a small system, walking the OWASP Top 10 on Python web code, and triaging the output of `bandit`, `semgrep`, and `pip-audit`.

@@ -72,6 +72,16 @@ By the end of this week, you will be able to:
 
 ---
 
+## Standards this week meets
+
+| Bar | What this week is measured against |
+| --- | --- |
+| University | `CIS 4361` — use public-key primitives correctly inside a deployed protocol: elliptic-curve key exchange, authenticated encryption, keys as identity in place of a certificate hierarchy, and a handshake pattern read from the paper that specifies it rather than from a tutorial. |
+| Industry | Design and document a defended small network — the ruleset, the sensor placement and its tuning, the tunnel and its peers, the segmentation rationale — so that a colleague who has never seen it can rebuild it from the repository alone. |
+| Beyond the bar | The deliverable is the auditor's packet itself, shipped as fillable starters rather than described — topology and addressing plan, an allowed-flow matrix with a justification on every row, and a runbook for the three operations that actually recur — `mini-project/starter/runbook-template.md` |
+
+---
+
 ## Prerequisites
 
 - **Weeks 1 through 9 completed.** Week 2 covered the networking primitives this week applies — IP, TCP, UDP, the kernel's view of an interface — and Week 9's log-forensics discipline carries over directly: every artefact this week (rule files, sensor configs, key inventories) is treated as something an auditor will read.

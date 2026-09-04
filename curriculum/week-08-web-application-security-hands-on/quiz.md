@@ -22,6 +22,13 @@ Ten questions. Lectures closed. Aim for 9/10. The questions are written to be un
 - C) Decline. The CFAA / CMA / Directive 2013/40/EU criminalises unauthorised access regardless of payload size or intent. Either the vendor authorises the test in writing or it does not get tested by you. Suggest the teammate use the vendor's published security-disclosure channel.
 - D) Run the payload only if the site uses Cloudflare, since Cloudflare would block anything truly damaging.
 
+<details>
+<summary>Answer</summary>
+
+**C.** The CFAA / CMA / Directive 2013/40/EU treats unauthorised access as a crime regardless of payload intent. The single right move is to decline and route the report through the vendor's published channel. (Lecture 1 banner; Lecture 2 banner; Week 7 lecture 1.)
+
+</details>
+
 ---
 
 **Q2.** Reflected XSS payload `<script>alert(1)</script>` lands on a page that uses Jinja's default autoescape and *no* `Markup()` wrapper. What does the browser receive in the response body?
@@ -30,6 +37,13 @@ Ten questions. Lectures closed. Aim for 9/10. The questions are written to be un
 - B) `&lt;script&gt;alert(1)&lt;/script&gt;` (rendered as literal text by the browser).
 - C) `%3Cscript%3Ealert(1)%3C/script%3E` (URL-encoded).
 - D) Nothing — Jinja drops the value.
+
+<details>
+<summary>Answer</summary>
+
+**B.** Jinja's default autoescape encodes `<`, `>`, `&`, `"`, `'`. The browser receives `&lt;script&gt;alert(1)&lt;/script&gt;`, which renders as the literal six-character sequence `<script>alert(1)</script>` displayed on the page, not as an executable tag. (Lecture 2 § 2; Lecture 3 § 2; Jinja docs on autoescape.)
+
+</details>
 
 ---
 
@@ -40,6 +54,13 @@ Ten questions. Lectures closed. Aim for 9/10. The questions are written to be un
 - C) Python's `subprocess` always invokes a shell internally.
 - D) `convert` interprets the backslash-semicolon as a delimiter and runs `id`.
 
+<details>
+<summary>Answer</summary>
+
+**B.** With `shell=False` and an argv list, the OS executes `argv[0]` directly and passes `argv[1:]` as arguments without any shell parsing. The semicolon and `id` are characters inside the second argument; the shell never sees them. (Lecture 3 § 3; Python `subprocess` docs Security Considerations.)
+
+</details>
+
 ---
 
 **Q4.** A scanner reports an IDOR at `/profile?id=N`. You log in as user 1 and verify `GET /profile?id=2` returns user 2's data. The patch in your application should:
@@ -48,6 +69,13 @@ Ten questions. Lectures closed. Aim for 9/10. The questions are written to be un
 - B) Use a hash of the user id in the URL so the attacker cannot guess valid ids.
 - C) Add an ownership check in the view: if the requested id is not the session user's id and the session user is not an admin, return 403.
 - D) Move the endpoint behind HTTPS.
+
+<details>
+<summary>Answer</summary>
+
+**C.** The right patch is an ownership check at the start of the view. Encoding the id (A) does not prevent enumeration. Hashing the id (B) is "security through obscurity" — useful as defence-in-depth but not a primary control. HTTPS (D) is unrelated to authorisation. (Lecture 3 § 4.1.)
+
+</details>
 
 ---
 
@@ -58,6 +86,13 @@ Ten questions. Lectures closed. Aim for 9/10. The questions are written to be un
 - C) `random.random()` is the Mersenne Twister: it is fast and statistically uniform, but its state can be reconstructed from a handful of consecutive outputs, so future tokens are predictable. The correct API for security-sensitive randomness is `secrets.token_urlsafe()` from the `secrets` module.
 - D) The token does not include a timestamp.
 
+<details>
+<summary>Answer</summary>
+
+**C.** Mersenne Twister state recoverability is the canonical reason `random` is unsuitable for security. `secrets.token_urlsafe()` reads from the OS CSPRNG and is the right replacement. (Lecture 3 § 6.3; Python `secrets` docs.)
+
+</details>
+
 ---
 
 **Q6.** Python's `pickle.loads()` on attacker-controlled bytes is dangerous because:
@@ -66,6 +101,13 @@ Ten questions. Lectures closed. Aim for 9/10. The questions are written to be un
 - B) Pickle decompresses very slowly, leading to a denial of service.
 - C) Pickle is incompatible with Python 3.
 - D) The pickle byte stream is base64-encoded by default.
+
+<details>
+<summary>Answer</summary>
+
+**A.** Pickle's `__reduce__` protocol returns a `(callable, args)` tuple that the unpickler invokes. An attacker who controls the bytes can make this any callable, including `os.system`. (Lecture 2 § 9; Python `pickle` docs first paragraph.)
+
+</details>
 
 ---
 
@@ -76,6 +118,13 @@ Ten questions. Lectures closed. Aim for 9/10. The questions are written to be un
 - C) The customer database's schema.
 - D) Persistent shell access to the host.
 
+<details>
+<summary>Answer</summary>
+
+**B.** The metadata service is the canonical SSRF target on cloud hosts. The Capital One 2019 breach exfiltrated S3 data this way. (Lecture 2 § 10; Lecture 3 § 8.)
+
+</details>
+
 ---
 
 **Q8.** A Content Security Policy of `default-src 'self'; script-src 'self'; ...` (no `'unsafe-inline'`) is loaded for a page that, due to a regression, now contains an inline `<script>alert(1)</script>` injected by an XSS bug. What does the browser do?
@@ -84,6 +133,13 @@ Ten questions. Lectures closed. Aim for 9/10. The questions are written to be un
 - B) Refuses to execute the inline script, logs a "Refused to execute inline script" violation in the developer console, and (if `report-to` / `report-uri` is configured) sends a violation report to the configured endpoint.
 - C) Strips the script tag from the response.
 - D) Encodes the `<` and `>` characters in the response.
+
+<details>
+<summary>Answer</summary>
+
+**B.** CSP applies to inline scripts as well as external ones. Without `'unsafe-inline'`, the policy refuses inline execution and logs a violation. (Lecture 3 § 9; MDN CSP overview.)
+
+</details>
 
 ---
 
@@ -94,6 +150,13 @@ Ten questions. Lectures closed. Aim for 9/10. The questions are written to be un
 - C) The presence of HTTP/2 on the wire.
 - D) A misconfigured TLS terminator.
 
+<details>
+<summary>Answer</summary>
+
+**B.** Smuggling is a *disagreement* between two HTTP processors. One processor is necessary but not sufficient; you need a parser disagreement somewhere on the path. (Lecture 3 § 10; Kettle 2019 paper.)
+
+</details>
+
 ---
 
 **Q10.** You are designing the patch for `/fetch-image?url=<...>`. A teammate suggests this defence: "look up the URL's hostname, check the resulting IP against an allow-list of public IPs, and refuse to fetch if it resolves to a private IP." Why is this fix not enough?
@@ -103,26 +166,11 @@ Ten questions. Lectures closed. Aim for 9/10. The questions are written to be un
 - C) `socket.getaddrinfo` is slow.
 - D) The fix needs to be applied at the load balancer, not the application.
 
+<details>
+<summary>Answer</summary>
+
+**B.** DNS rebinding defeats resolve-then-fetch defences when the resolve happens at the check step and a separate resolve happens at the fetch step. The fix is to resolve once and pass the IP to the fetcher with an explicit Host header. (Lecture 3 § 8; OWASP SSRF Prevention Cheat Sheet.)
+
+</details>
+
 ---
-
-## Answer key
-
-1. **C.** The CFAA / CMA / Directive 2013/40/EU treats unauthorised access as a crime regardless of payload intent. The single right move is to decline and route the report through the vendor's published channel. (Lecture 1 banner; Lecture 2 banner; Week 7 lecture 1.)
-
-2. **B.** Jinja's default autoescape encodes `<`, `>`, `&`, `"`, `'`. The browser receives `&lt;script&gt;alert(1)&lt;/script&gt;`, which renders as the literal six-character sequence `<script>alert(1)</script>` displayed on the page, not as an executable tag. (Lecture 2 § 2; Lecture 3 § 2; Jinja docs on autoescape.)
-
-3. **B.** With `shell=False` and an argv list, the OS executes `argv[0]` directly and passes `argv[1:]` as arguments without any shell parsing. The semicolon and `id` are characters inside the second argument; the shell never sees them. (Lecture 3 § 3; Python `subprocess` docs Security Considerations.)
-
-4. **C.** The right patch is an ownership check at the start of the view. Encoding the id (A) does not prevent enumeration. Hashing the id (B) is "security through obscurity" — useful as defence-in-depth but not a primary control. HTTPS (D) is unrelated to authorisation. (Lecture 3 § 4.1.)
-
-5. **C.** Mersenne Twister state recoverability is the canonical reason `random` is unsuitable for security. `secrets.token_urlsafe()` reads from the OS CSPRNG and is the right replacement. (Lecture 3 § 6.3; Python `secrets` docs.)
-
-6. **A.** Pickle's `__reduce__` protocol returns a `(callable, args)` tuple that the unpickler invokes. An attacker who controls the bytes can make this any callable, including `os.system`. (Lecture 2 § 9; Python `pickle` docs first paragraph.)
-
-7. **B.** The metadata service is the canonical SSRF target on cloud hosts. The Capital One 2019 breach exfiltrated S3 data this way. (Lecture 2 § 10; Lecture 3 § 8.)
-
-8. **B.** CSP applies to inline scripts as well as external ones. Without `'unsafe-inline'`, the policy refuses inline execution and logs a violation. (Lecture 3 § 9; MDN CSP overview.)
-
-9. **B.** Smuggling is a *disagreement* between two HTTP processors. One processor is necessary but not sufficient; you need a parser disagreement somewhere on the path. (Lecture 3 § 10; Kettle 2019 paper.)
-
-10. **B.** DNS rebinding defeats resolve-then-fetch defences when the resolve happens at the check step and a separate resolve happens at the fetch step. The fix is to resolve once and pass the IP to the fetcher with an explicit Host header. (Lecture 3 § 8; OWASP SSRF Prevention Cheat Sheet.)

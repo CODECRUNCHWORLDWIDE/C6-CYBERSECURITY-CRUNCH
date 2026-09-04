@@ -54,6 +54,16 @@ By the end of this week, you will be able to:
 
 ---
 
+## Standards this week meets
+
+| Bar | What this week is measured against |
+| --- | --- |
+| University | `CIS 4360` — exploit each canonical web vulnerability class by hand against a controlled target, map each to its weakness identifier and category, then patch the application and demonstrate that the patch holds. |
+| Industry | Drive the intercepting proxy, confirm the finding by hand rather than trusting the scanner, ship the patch, and prove with a repeatable check that the exploit no longer works. |
+| Beyond the bar | Two scanners are pointed at the same target and their outputs are diffed — where each is strong, where each is blind, and what neither of them found — the judgement a single-tool syllabus cannot teach — `challenges/challenge-02-zap-vs-burp-finding-comparison.md` |
+
+---
+
 ## Prerequisites
 
 - **Weeks 1 through 7 completed.** Weeks 4 (OWASP Top 10 conceptual), 5 (toolchain), 6 (code review), and 7 (authorised recon) are the closest dependencies. Week 4 named these bug classes; this week makes you put your hands on them.

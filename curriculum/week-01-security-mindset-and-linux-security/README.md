@@ -39,6 +39,16 @@ By the end of this week, you will be able to:
 
 ---
 
+## Standards this week meets
+
+| Bar | What this week is measured against |
+| --- | --- |
+| University | `CIS 4360` — state the security properties a system is meant to hold, use *asset*, *threat*, *vulnerability* and *risk* to mean four different things, and read and audit an operating system's discretionary access-control model — permission bits, `setuid`, `sudo` policy and capabilities — against the principle of least privilege. |
+| Industry | Audit a Linux host you have just been handed: who can escalate to root, under what password requirement, which binaries carry `setuid`, and what the authentication log says has already been tried against it — then write it up so the owner can act on it. |
+| Beyond the bar | The week ends on a live public wargame rather than a worksheet — six levels solved on the learner's own account against a remote system built for exactly this, with a written post-game note on what each level taught — `challenges/challenge-01-overthewire-bandit.md` |
+
+---
+
 ## Prerequisites
 
 - **C1 weeks 1-11** completed (Python, shell comfort).

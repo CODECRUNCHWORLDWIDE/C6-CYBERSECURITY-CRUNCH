@@ -48,6 +48,16 @@ By the end of this week, you will be able to:
 
 ---
 
+## Standards this week meets
+
+| Bar | What this week is measured against |
+| --- | --- |
+| University | `CIS 4360` — identify the language-level and standard-library constructs that turn untrusted input into code execution, replace each with a safe alternative, and configure static analysis and dependency auditing over a real codebase. |
+| Industry | Take an unfamiliar repository on Monday, run the analysis toolchain over it, triage every finding into fix-now, accept-with-a-written-reason, false-positive or out-of-scope, and leave behind a pipeline that catches the same class on every future change. |
+| Beyond the bar | Algorithmic denial of service gets the full treatment most secure-coding material skips — classify the expression, prove the blow-up with the doubling test, then patch it three different ways and argue for one — `exercises/exercise-02-redos-attack.md` |
+
+---
+
 ## Prerequisites
 
 - **Weeks 1, 2, 3, and 4 completed.** You should be comfortable in a Linux terminal, able to read a PCAP, able to produce a small threat model, and able to walk the OWASP Top 10 against a Python web app.

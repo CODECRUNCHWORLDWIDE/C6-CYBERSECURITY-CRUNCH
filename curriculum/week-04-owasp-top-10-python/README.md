@@ -43,6 +43,16 @@ By the end of this week, you will be able to:
 
 ---
 
+## Standards this week meets
+
+| Bar | What this week is measured against |
+| --- | --- |
+| University | `CS 161` — name the recurring vulnerability classes of a web application, demonstrate each one in running code, write the idiomatic remediation for each, and keep authentication, authorisation, session management and identification apart as four separate failure modes. |
+| Industry | Audit a service against the current vulnerability list, anchor every finding to a line of code, and file it in the shape a remediation team can work from — title, location, severity, weakness identifier, category, reproduction, fix. |
+| Beyond the bar | Every category is also taught from the defender's chair — which log line, which metric, which proxy rule and which response header would have caught it — a view the attack-side treatment on its own never provides — `lecture-notes/03-the-rest-vulnerable-components-logging-ssrf.md` |
+
+---
+
 ## Prerequisites
 
 - **Weeks 1, 2, and 3 completed.** You should be comfortable in a Linux terminal, able to read a PCAP and an `nginx` config, and able to produce a small threat model without prompting.
